@@ -1343,17 +1343,36 @@ function initMarcas() {
 
 /* Seguro para celulares chicos: si el texto de una placa no entra, achica su contenido
    (hasta un 70%) en vez de dejarlo cortado */
+// Ancho de tarjeta para el que están pensados los textos. En pantallas más bajas (por ejemplo el
+// navegador interno de LinkedIn) la tarjeta se angosta y todo su contenido se achica parejo.
+const CZ_ANCHO_BASE = 262;
+
+// algunos navegadores internos de Android agrandan la letra por su cuenta: se mide cuánto
+function factorLetra() {
+  const p = document.createElement('div');
+  p.style.cssText = 'position:absolute;visibility:hidden;font-size:100px;height:1em;width:1em;line-height:1';
+  document.body.appendChild(p);
+  const f = p.offsetHeight / 100;
+  p.remove();
+  return f > 1.02 ? f : 1;
+}
+
 function ajustarPlaca(sl) {
-  if (!sl || sl.closest('.cz--lab')) return;
+  if (!sl) return;
+  const cz = sl.closest('.cz');
+  if (!cz || !cz.clientWidth) return;
+  sl.style.zoom = Math.min(1, cz.clientWidth / CZ_ANCHO_BASE) / factorLetra();
   const hijos = [...sl.children].filter(c => !c.classList.contains('cz__num'));
   hijos.forEach(c => { c.style.zoom = ''; });
   if (!sl.clientHeight) return;
   let z = 1;
-  while (sl.scrollHeight > sl.clientHeight + 1 && z > 0.7) {
+  while (sl.scrollHeight > sl.clientHeight + 2 && z > 0.7) {
     z -= 0.05;
     hijos.forEach(c => { c.style.zoom = z; });
   }
 }
-window.addEventListener('resize', () => {
+function ajustarPlacas() {
   document.querySelectorAll('.cz__slide.activo').forEach(ajustarPlaca);
-});
+}
+window.addEventListener('resize', ajustarPlacas);
+if (document.fonts && document.fonts.ready) document.fonts.ready.then(ajustarPlacas);
