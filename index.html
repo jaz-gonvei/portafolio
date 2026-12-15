@@ -1,0 +1,1055 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Línea 005 — Jazmín González Veiga · Portafolio</title>
+  <meta name="description" content="Portafolio de Jazmín González Veiga (Jaz Gonvei), publicista en Mar del Plata: creatividad y producción digital. Mini Ánima, CHEZ Coffee, Lolet Bikinis y Farmacias del Puerto.">
+  <meta name="theme-color" content="#2C1A0E">
+  <!-- vista previa al compartir (LinkedIn / WhatsApp) -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Línea 005 — Portafolio de Jaz Gonvei">
+  <meta property="og:description" content="Subí al colectivo: contenido, fotografía e identidad de marca para Mini Ánima, CHEZ Coffee, Lolet Bikinis y Farmacias del Puerto.">
+  <meta property="og:image" content="https://jazgonvei.com.ar/assets/img/web/og-linea005.jpg">
+  <meta property="og:url" content="https://jazgonvei.com.ar/">
+  <link rel="canonical" href="https://jazgonvei.com.ar/">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://jazgonvei.com.ar/assets/img/web/og-linea005.jpg">
+  <link rel="icon" href="assets/img/web/favicon-005.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="assets/img/web/icono-005-180.png">
+  <link rel="preload" as="image" href="assets/img/web/COLECTIVO_FRENTE.webp">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <!-- una sola familia: Montserrat (pesos 300–900 + itálicas) -->
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,300;1,400;1,700;1,800;1,900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css?v=20261216b">
+</head>
+<body>
+
+  <!-- ══ FLUJO: recorrido de paradas (navegación) + boleto de contacto ══ -->
+  <nav class="ruta" id="ruta" aria-label="Recorrido de la Línea 005">
+    <span class="ruta__chapa" aria-hidden="true">005</span>
+    <ol class="ruta__paradas">
+      <li data-ir="1"><button type="button" data-ir="1" aria-label="Subir · Inicio"><i></i><span>Subir</span></button></li>
+      <li data-ir="2"><button type="button" data-ir="2" aria-label="Pagar el boleto · Sobre mí"><i></i><span>Pagar</span></button></li>
+      <li data-ir="4"><button type="button" data-ir="4" aria-label="Viajar · Trabajos"><i></i><span>Viajar</span></button></li>
+      <li data-ir="5"><button type="button" data-ir="5" aria-label="Bajar · Contacto"><i></i><span>Bajar</span></button></li>
+    </ol>
+  </nav>
+
+  <!-- MENÚ LATERAL: trabajos + contacto en un solo lugar -->
+  <button type="button" class="boleto-chip" id="boleto-chip" aria-expanded="false" aria-controls="boleto">
+    <span class="boleto-chip__ico" aria-hidden="true">☰</span><span class="boleto-chip__txt">Menú</span>
+  </button>
+  <div class="boleto menu-lateral" id="boleto" role="dialog" aria-label="Trabajos y contacto de Jaz" hidden>
+    <button type="button" class="menu-lateral__cerrar" id="menu-cerrar" aria-label="Cerrar menú">✕</button>
+    <p class="boleto__linea">LÍNEA 005</p>
+    <p class="boleto__nombre">Jazmín González Veiga</p>
+    <p class="boleto__rol">Publicista · Creatividad y producción digital · Mar del Plata</p>
+    <a class="menu-lateral__cv" href="assets/cv/CV Jazmin Gonzalez Veiga.pdf" target="_blank" rel="noopener">Ver CV <span aria-hidden="true">↗</span></a>
+
+    <p class="menu-lateral__titulo">Trabajos</p>
+    <div class="boleto__links">
+      <button type="button" class="boleto__link" data-app="mini"><b>Mini Ánima</b><span>Social media · Fotografía · Edición</span></button>
+      <button type="button" class="boleto__link" data-app="farmacias"><b>Farmacias del Puerto</b><span>Redes · Diseño · PDV</span></button>
+      <button type="button" class="boleto__link" data-app="chez"><b>CHEZ Coffee</b><span>Identidad de marca · Contenido</span></button>
+      <button type="button" class="boleto__link" data-app="lolet"><b>Lolet Bikinis</b><span>Fotografía · Contenido</span></button>
+    </div>
+
+    <p class="menu-lateral__titulo">Contacto</p>
+    <div class="boleto__links">
+      <a class="boleto__link" href="mailto:gonzalezveigajazmin@gmail.com"><b>Escribime</b><span>gonzalezveigajazmin@gmail.com</span></a>
+      <a class="boleto__link" href="https://www.linkedin.com/in/jazmingonvei" target="_blank" rel="noopener"><b>LinkedIn</b><span>/in/jazmingonvei</span></a>
+    </div>
+  </div>
+
+  <!-- ══ 01 — SUBIR AL COLECTIVO ══ -->
+  <section id="momento-01" class="momento m01 activo" data-momento="1">
+    <div class="m01__escena">
+      <img
+        src="assets/img/web/COLECTIVO_FRENTE.webp"
+        alt="Colectivo Línea 005 llegando a la parada"
+        class="m01__cole-img"
+        id="cole-frente"
+      >
+    </div>
+    <div class="zocalo zocalo--m01">
+      <div class="m01__id">
+        <p class="m01__nombre">Jazmín González Veiga</p>
+        <p class="m01__rol">Publicista · Creatividad y producción digital</p>
+      </div>
+      <button class="m01__btn" id="btn-subir" onclick="irAConTransicion(2, 'sube')">
+        <img src="assets/img/web/boton_1.webp" alt="subir" class="btn__img"
+          onerror="this.style.display='none'; this.nextElementSibling.style.display='inline';">
+        <span style="display:none;">↑ subir</span>
+      </button>
+    </div>
+    <div class="m01__sound-note">♪ motor · puerta neumática</div>
+  </section>
+
+  <!-- ══ TRANSICIÓN 01→02 — SUBIENDO LA ESCALERA ══ -->
+  <section id="transicion-sube" class="transicion transicion--sube">
+    <video class="transicion__video" muted loop playsinline preload="auto">
+      <source src="assets/video/SUBIDA.mp4" type="video/mp4">
+    </video>
+  </section>
+
+  <!-- ══ 02 — INTERIOR + SUBE (escena panorámica: se arrastra hacia el lector de SUBE) ══ -->
+  <section id="momento-02" class="momento m02" data-momento="2">
+    <button class="nav-volver" onclick="retroceder()">← volver</button>
+
+    <div class="pano" id="pano">
+      <div class="pano__track" id="pano-track">
+        <!-- panorámica de Jaz: lector de SUBE a la izquierda, interior a la derecha -->
+        <img src="assets/img/web/PANORAMICA_INTERIOR_v3.jpg" alt="Interior del colectivo La Feliz con el lector de SUBE" class="pano__img" id="pano-img" draggable="false">
+        <!-- hoja con CV resumido: viaja con la imagen, sobre el interior -->
+        <div class="pano__papel" id="pano-papel">
+          <div class="m02__papel-wrap" id="papel-cv">
+            <div class="tablilla-caja">
+              <div class="tablilla" role="img" aria-label="CV de Jazmín González Veiga">
+                <span class="tablilla__clip" aria-hidden="true"></span>
+                <img src="assets/img/web/CV_VISUAL.jpg" alt="" class="tablilla__cv" draggable="false">
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="zocalo zocalo--pano">
+      <button type="button" class="pano__pista" id="pano-pista" onclick="panoIr(1)"><span aria-hidden="true">←</span> Arrastrá para pagar la SUBE</button>
+      <div class="pano__pago" id="pano-pago">
+        <button class="m02__sube" id="m02-sube" onclick="pagarDesdeInterior()" aria-label="Pagar con la SUBE y empezar el viaje">
+          <img src="assets/img/web/TARJETA_SUBE.webp" alt="Tarjeta SUBE" class="m02__sube-img" draggable="false">
+        </button>
+        <p class="m03__tip m02__tip">Tocá la SUBE para pagar el boleto</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══ 03 — PAGAR LA SUBE ══ -->
+  <section id="momento-03" class="momento m03" data-momento="3">
+    <button class="nav-volver" onclick="irA(2)">← volver</button>
+
+    <div class="m03__lector-wrap">
+      <img
+        src="assets/img/web/LECTOR_SUBE.jpg"
+        alt="Lector de SUBE en el colectivo"
+        class="m03__lector-img"
+        id="lector-img"
+      >
+      <div class="m03__pantalla" id="lector-pantalla">
+        <span class="m03__pantalla-text" id="pantalla-text"></span>
+      </div>
+
+      <div class="zocalo zocalo--m03">
+        <button class="m03__card" id="sube-card" onclick="pagarSube()" aria-label="Pagar con la SUBE">
+          <img
+            src="assets/img/web/TARJETA_SUBE.webp"
+            alt="Tarjeta SUBE"
+            class="m03__card-img"
+            onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
+          >
+          <span class="m03__card-label" style="display:none;">SUBE</span>
+        </button>
+        <p class="m03__tip" id="sube-tip">Tocá la SUBE para pagar el boleto</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══ 04 — EL VIAJE ══ -->
+  <section id="momento-04" class="momento m04" data-momento="4">
+    <button class="nav-volver nav-volver--claro" onclick="irA(2)">← volver</button>
+
+    <img
+      src="assets/img/web/COLECTIVO_POV.jpg"
+      alt="Interior del colectivo en movimiento"
+      class="m04__fondo-img"
+    >
+
+    <div class="m04__phone-wrap">
+      <div class="m04__phone-shell">
+        <div class="m04__phone-screen" id="phone-screen">
+
+          <!-- HOME DEL CELU -->
+          <div class="phone-home hm-home" id="phone-home">
+            <div class="phone-status-bar">
+              <span id="reloj-celu">--:--</span>
+            </div>
+            <div class="hm-body">
+              <button class="hm-avatar" onclick="abrirCV()" aria-label="Ver CV de Jaz">
+                <img src="assets/img/web/AVATAR_JAZ.webp" alt="Jaz Gonvei" class="hm-avatar__img">
+                <span class="hm-label">Jaz Gonvei · ver CV</span>
+              </button>
+              <div class="hm-grid">
+                <button class="hm-app" onclick="abrirApp('mini')">
+                  <img src="assets/img/web/ICONO_MINI_V2.svg" alt="" class="hm-app__icon">
+                  <span class="hm-label">Mini Ánima</span>
+                </button>
+                <button class="hm-app" onclick="abrirApp('chez')">
+                  <img src="assets/img/web/ICONO_CHEZ_V2.svg" alt="" class="hm-app__icon">
+                  <span class="hm-label">CHEZ Coffee</span>
+                </button>
+                <button class="hm-app" onclick="abrirApp('lolet')">
+                  <img src="assets/img/web/ICONO_LOLET_V2.svg" alt="" class="hm-app__icon">
+                  <span class="hm-label">Lolet Bikinis</span>
+                </button>
+                <button class="hm-app" onclick="abrirApp('farmacias')">
+                  <img src="assets/img/web/ICONO_FARMACIAS_V2.svg" alt="" class="hm-app__icon">
+                  <span class="hm-label">Farmacias del Puerto</span>
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- VISOR DE CV — texto real (se puede leer y copiar) + descarga del PDF -->
+          <div class="cv-viewer" id="cv-viewer">
+            <div class="cv-viewer__header">
+              <button class="cv-viewer__back" onclick="cerrarCV()">← volver</button>
+            </div>
+            <div class="cv-viewer__scroll" id="cv-viewer-scroll">
+              <div class="cvh cva">
+                <div class="cva__top">
+                  <img class="cva__foto" src="assets/img/web/FOTO_JAZ.jpg" alt="Foto de Jazmín González Veiga">
+                  <h2 class="cva__nombre">Jazmín González Veiga</h2>
+                  <p class="cva__rol">Publicista · Social Media y Contenido Digital</p>
+                  <p class="cva__lugar">📍 Mar del Plata, Argentina</p>
+                </div>
+
+                <p class="cva__frase">Trabajo de la idea a la pieza publicada: estrategia, foto, video y diseño para redes, e-commerce y punto de venta.</p>
+
+                <div class="cva__datos">
+                  <div><b>+3</b><span>años creando contenido</span></div>
+                  <div><b>4</b><span>marcas en el portfolio</span></div>
+                  <div><b>IA</b><span>en mi flujo de trabajo</span></div>
+                </div>
+
+                <h3 class="cva__h">¿Dónde trabajo?</h3>
+                <ul class="cva__lista">
+                  <li><b>Farmacias del Puerto</b><span>Social media y contenido · 2026 – hoy</span></li>
+                  <li><b>Mini Ánima</b><span>Contenido y foto de producto · 2024 – hoy</span></li>
+                  <li><b>CHEZ Coffee</b><span>Identidad de marca y contenido · 2025</span></li>
+                  <li><b>Lolet Bikinis</b><span>Fotografía y contenido · 2024 – 2025</span></li>
+                </ul>
+
+                <h3 class="cva__h">Lo que hago</h3>
+                <div class="cva__chips"><span>Social media</span><span>Estrategia de contenidos</span><span>Fotografía de producto</span><span>Edición de reels</span><span>Dirección de arte</span><span>Diseño gráfico</span><span>Copywriting</span></div>
+
+                <h3 class="cva__h">Herramientas</h3>
+                <div class="cva__chips cva__chips--suave"><span>Photoshop</span><span>Illustrator</span><span>Lightroom</span><span>Canva</span><span>CapCut</span><span>Meta Suite</span><span>Claude (IA)</span></div>
+
+                <h3 class="cva__h">Formación</h3>
+                <ul class="cva__lista">
+                  <li><b>Técnica Superior en Publicidad</b><span>HILET · 2020 – 2022</span></li>
+                  <li><b>Summer Digital · Creatividad para Redes</b><span>Brothers · 2024</span></li>
+                  <li><b>AI &amp; Content Marketing</b><span>Pocket AI · 2024</span></li>
+                </ul>
+
+                <div class="cva__acciones">
+                  <a class="cva__btn" href="assets/cv/CV Jazmin Gonzalez Veiga.pdf" target="_blank" rel="noopener">Ver CV completo ↗</a>
+                  <a class="cva__btn cva__btn--claro" href="mailto:gonzalezveigajazmin@gmail.com">Escribime</a>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- APP: CHEZ COFFEE -->
+          <div class="phone-app-view" id="app-chez" style="display:none;">
+            <div class="app-view__header app-view__header--chez">
+              <button class="app-view__back" onclick="volverHome()">← volver</button>
+            </div>
+            <div class="app-view__scroll mn">
+              <div class="app-view__hero app-view__hero--chez">
+                <img loading="lazy" src="assets/img/LOGO CHEZ.png" alt="CHEZ Coffee" class="app-view__hero-logo">
+              </div>
+              <div class="app-view__meta">
+                <p class="app-view__tag">IDENTIDAD DE MARCA · CONTENIDO · 2025</p>
+                <p class="app-view__proyecto-title">Cafetería en Autocity · Freelance</p>
+              </div>
+
+              <section class="mn__pilar">
+                <h3 class="mn__titulo">01 · Estrategia &amp; Identidad</h3>
+                <p class="mn__label">¿Qué hice?</p>
+                <p class="mn__que">Conceptualización, identidad visual y comunicación para una cafetería dentro de un espacio automotor: una marca con lenguaje propio, sin caer en lo temático.</p>
+                <div class="mn__contenido">
+                  <!-- FLASHES CHEZ: contexto → desafío → identidad → rol (fuente: case study de Jaz) -->
+                  <div class="cz" id="cz-branding">
+                    <div class="cz__progress"><i></i><i></i><i></i><i></i><i></i></div>
+                    <div class="cz__slide cz__slide--concepto">
+                      <p class="cz__num">01 · ¿Qué fue CHEZ?</p>
+                      <p class="cz__frase"><span>CHEZ coffee.</span><span>Dentro de Autocity.</span></p>
+                      <p class="cz__nota">Proyecto freelance de 2025 en Mar del Plata: una cafetería dentro de un espacio automotor. Hoy ya no está en funcionamiento.</p>
+                    </div>
+                    <div class="cz__slide">
+                      <p class="cz__num">02 · Desafío</p>
+                      <p class="cz__big cz__big--chico">Una marca desde cero</p>
+                      <p class="cz__big-sub">en un entorno no gastronómico</p>
+                      <p class="cz__nota">Crear toda la identidad y que no se viera como un servicio más de Autocity, uniendo café y mundo automotor sin caer en lo literal.</p>
+                    </div>
+                    <div class="cz__slide cz__slide--ident">
+                      <p class="cz__num">03 · Identidad</p>
+                      <img loading="lazy" class="cz__ident-logo" src="assets/img/chez/BRANDING 2.jpg" alt="Isologo CHEZ coffee">
+                      <div class="cz__mini-chips"><i style="--c:#E41513"></i><i style="--c:#402F30"></i><i style="--c:#F6E9DB"></i></div>
+                      <p class="cz__ident-tipo">MONTSERRAT · MEDIUM · SEMIBOLD · BOLD</p>
+                      <p class="cz__nota">Isologo con tres C rotadas a 90° que dibujan el latte art. Rojo como acento sobre tonos cálidos.</p>
+                    </div>
+                    <div class="cz__slide">
+                      <p class="cz__num">04 · Qué hice</p>
+                      <div class="cz__tags"><span>Dirección creativa</span><span>Identidad visual</span><span>Estrategia de contenidos</span><span>Cartelería</span><span>Gestión de redes</span></div>
+                      <p class="cz__nota">Bajé toda la estética al punto de venta y a las redes, con un tono cercano, seguro y urbano: «Conocemos del buen café».</p>
+                    </div>
+                    <div class="cz__slide">
+                      <p class="cz__num">05 · Resultado</p>
+                      <p class="cz__big">+100</p>
+                      <p class="cz__big-sub">seguidores nuevos con un posteo</p>
+                      <p class="cz__nota">«Decime si esto no es un buen plan», con el sánguche 55, llamó la atención en el orgánico y terminó de escalar con pauta.</p>
+                    </div>
+                    <button class="cz__tap cz__tap--izq" aria-label="anterior"></button>
+                    <button class="cz__tap cz__tap--der" aria-label="siguiente"></button>
+                  </div>
+                </div>
+              </section>
+
+              <section class="mn__pilar">
+                <h3 class="mn__titulo">02 · Contenido &amp; Fotografía</h3>
+                <p class="mn__label">¿Qué hice?</p>
+                <p class="mn__que">Fotografía gastronómica, carruseles y reels que llevan la pausa CHEZ al feed: producto real, momentos del local y un tono propio.</p>
+                <div class="mn__contenido">
+                  <div class="carrusel" data-carrusel="chez-clasico">
+                  <div class="carrusel__track">
+                    <img class="carrusel__img" src="assets/img/chez/CARRU CLASICO 1.jpg" alt="Hay clásicos que no fallan · 1" loading="lazy">
+                    <img class="carrusel__img" src="assets/img/chez/CARRU CLASICO 2.jpg" alt="Hay clásicos que no fallan · 2" loading="lazy">
+                    <img class="carrusel__img" src="assets/img/chez/CARRU CLASICO 3.jpg" alt="Hay clásicos que no fallan · 3" loading="lazy">
+                    <img class="carrusel__img" src="assets/img/chez/CARRU CLASICO 4.jpg" alt="Hay clásicos que no fallan · 4" loading="lazy">
+                  </div>
+                  <div class="carrusel__dots"></div>
+                  </div>
+                  <div class="carrusel" data-carrusel="chez-julio">
+                  <div class="carrusel__track">
+                    <img class="carrusel__img" src="assets/img/chez/CARRU JULIO 1.jpg" alt="Llegó julio a CHEZ · 1" loading="lazy">
+                    <img class="carrusel__img" src="assets/img/chez/CARRU JULIO 2.jpg" alt="Llegó julio a CHEZ · 2" loading="lazy">
+                    <img class="carrusel__img" src="assets/img/chez/CARRU JULIO 3.jpg" alt="Llegó julio a CHEZ · 3" loading="lazy">
+                  </div>
+                  <div class="carrusel__dots"></div>
+                  </div>
+                  <div class="carrusel" data-carrusel="chez-combo">
+                  <div class="carrusel__track">
+                    <img class="carrusel__img" src="assets/img/chez/CARRU COMBO 1.jpg" alt="Decime si esto no es un buen plan · 1" loading="lazy">
+                    <video poster="assets/img/posters/SANGUCHE 55.jpg" class="carrusel__img" src="assets/video/chez/SANGUCHE 55.mp4" loop muted playsinline preload="none"></video>
+                    <img class="carrusel__img" src="assets/img/chez/CARRU COMBO 2.jpg" alt="Decime si esto no es un buen plan · 3" loading="lazy">
+                  </div>
+                  <div class="carrusel__dots"></div>
+                  </div>
+                  <div class="app-view__masonry"><div class="media-item media-item--tall" data-caption="A qué huele CHEZ a las 8am">
+                    <video class="media-video" loop muted playsinline preload="none" poster="assets/img/chez/PORTADA 8AM.jpg">
+                      <source src="assets/video/chez/MEDIALUNAS.mp4" type="video/mp4">
+                    </video>
+                    <span class="media-badge">▶ video</span>
+                  </div><div class="media-item media-item--tall" data-caption="Vamos por un café">
+                    <video poster="assets/img/posters/REEL GENERICO.jpg" class="media-video" loop muted playsinline preload="none">
+                      <source src="assets/video/chez/REEL GENERICO.mp4" type="video/mp4">
+                    </video>
+                    <span class="media-badge">▶ video</span>
+                  </div><div class="media-item media-item--tall" data-caption="Horno abierto">
+                    <video poster="assets/img/posters/HORNO ABIERTO.jpg" class="media-video" loop muted playsinline preload="none">
+                      <source src="assets/video/chez/HORNO ABIERTO.mp4" type="video/mp4">
+                    </video>
+                    <span class="media-badge">▶ video</span>
+                  </div></div>
+                </div>
+              </section>
+
+            </div>
+          </div>
+
+          <!-- APP: MINI ÁNIMA (sistema de pilares) -->
+          <div class="phone-app-view" id="app-mini" style="display:none;">
+            <div class="app-view__header app-view__header--mini">
+              <button class="app-view__back" onclick="volverHome()">← volver</button>
+            </div>
+            <div class="app-view__scroll mn">
+              <div class="app-view__hero app-view__hero--mini">
+                <img loading="lazy" src="assets/img/LOGO MINI ANIMA.png" alt="Mini Ánima" class="app-view__hero-logo">
+              </div>
+              <div class="app-view__meta">
+                <p class="app-view__tag">SOCIAL MEDIA · FOTOGRAFÍA · EDICIÓN AUDIOVISUAL</p>
+                <p class="app-view__proyecto-title">Indumentaria para bebés y chicos</p>
+                <p class="app-view__proyecto-desc">Integro el equipo de contenido: planificación, producción y edición de contenido para redes y tienda online.</p>
+              </div>
+              <!-- FLASHES MINI ÁNIMA: lo primero que tiene que saber un recruiter (avanzan solos; tap izq/der) -->
+              <div class="cz-intro">
+                  <div class="cz cz--mini">
+                    <div class="cz__progress"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+                    <div class="cz__slide cz__slide--concepto">
+                      <p class="cz__num">01 · Mini Ánima</p>
+                      <p class="cz__frase"><span>Marca familiar.</span><span>Desde 2017.</span><span>Hecha en Mar del Plata.</span></p>
+                      <p class="cz__nota">Ropa para bebés y chicos de 0 a 8 años, con diseño propio y más de 350.000 pedidos en su tienda online.</p>
+                    </div>
+                    <div class="cz__slide">
+                      <p class="cz__num">02 · Comunidad</p>
+                      <p class="cz__big">691 mil</p>
+                      <p class="cz__big-sub">seguidores en Instagram</p>
+                      <p class="cz__nota">Una comunidad grande que espera contenido nuevo todos los días.</p>
+                    </div>
+                    <div class="cz__slide">
+                      <p class="cz__num">03 · Desafío</p>
+                      <p class="cz__big cz__big--chico">Que se comparta</p>
+                      <p class="cz__big-sub">llegar a más familias, más allá del producto</p>
+                      <p class="cz__nota">Buscamos todo el tiempo estrategias que se adapten a lo que el público consume hoy, con volumen diario para el orgánico y piezas para anuncios.</p>
+                    </div>
+                    <div class="cz__slide">
+                      <p class="cz__num">04 · Qué hacemos</p>
+                      <div class="cz__tags"><span>Reels de prueba</span><span>Animaciones con IA</span><span>POVs de mamás</span><span>Always On diario</span><span>Piezas para ads</span></div>
+                      <p class="cz__nota">Reels y animaciones con IA que cuentan una historia o resuelven un problema, y POVs donde la mamá se siente identificada.</p>
+                    </div>
+                    <div class="cz__slide">
+                      <p class="cz__num">05 · Resultado</p>
+                      <p class="cz__big">391</p>
+                      <p class="cz__big-sub">reposts de un solo reel</p>
+                      <p class="cz__nota">«POV: Sos mamá y ya te da miedo leer “Buen día, familias”», uno de los Always On con mejores resultados, con 36 comentarios.</p>
+                    </div>
+                    <div class="cz__slide">
+                      <p class="cz__num">06 · Mi aporte al equipo</p>
+                      <div class="cz__tags"><span>Social media</span><span>Fotografía de producto</span><span>Edición de video</span><span>Planificación de contenido</span></div>
+                      <p class="cz__nota">Hace tres años integro el equipo de contenido de una marca con más de 25 personas: planificación, producción y edición.</p>
+                    </div>
+                    <div class="cz__slide cz__slide--foto">
+                      <p class="cz__num">07 · E-commerce</p>
+                      <img loading="lazy" class="cz__foto" src="assets/img/FOTO PRODUCTO 5.webp" alt="Foto de producto Mini Ánima">
+                      <p class="cz__nota">Foto de producto para la tienda online desde la colección Otoño-Invierno 2024.</p>
+                    </div>
+                    <button class="cz__tap cz__tap--izq" aria-label="anterior"></button>
+                    <button class="cz__tap cz__tap--der" aria-label="siguiente"></button>
+                  </div>
+              </div>
+
+
+              <section class="mn__pilar">
+                <h3 class="mn__titulo">01 · Contenido</h3>
+                <p class="mn__label">¿Qué hicimos?</p>
+                <p class="mn__que">En equipo, planificamos, producimos y editamos el contenido para redes: fotografía, carruseles y reels para mostrar colecciones, producto y promociones, más el contenido Always On del día a día.</p>
+                <div class="mn__contenido">
+                  <div class="carrusel" data-carrusel="mini-campana">
+                  <div class="carrusel__track">
+                    <img class="carrusel__img" src="assets/img/mini/CAMPANA VERANO 0.jpg" alt="Primavera Verano ya está disponible · portada" loading="lazy">
+                    <img class="carrusel__img" src="assets/img/mini/CAMPANA VERANO 1.jpg" alt="Campaña Verano · 1" loading="lazy">
+                    <img class="carrusel__img" src="assets/img/mini/CAMPANA VERANO 2.jpg" alt="Campaña Verano · 2" loading="lazy">
+                    <img class="carrusel__img" src="assets/img/mini/CAMPANA VERANO 3.jpg" alt="Campaña Verano · 3" loading="lazy">
+                    <img class="carrusel__img" src="assets/img/mini/CAMPANA VERANO 4.jpg" alt="Campaña Verano · 4" loading="lazy">
+                    <img class="carrusel__img" src="assets/img/mini/CAMPANA VERANO 5.jpg" alt="Campaña Verano · 5" loading="lazy">
+                    <img class="carrusel__img" src="assets/img/mini/CAMPANA VERANO 6.jpg" alt="Campaña Verano · 6" loading="lazy">
+                    <img class="carrusel__img" src="assets/img/mini/CAMPANA VERANO 7.jpg" alt="Campaña Verano · 7" loading="lazy">
+                    <img class="carrusel__img" src="assets/img/mini/CAMPANA VERANO 8.jpg" alt="Campaña Verano · 8" loading="lazy">
+                  </div>
+                  <div class="carrusel__dots"></div>
+                  </div>
+                  <div class="carrusel" data-carrusel="mini-valenlook">
+                  <div class="carrusel__track">
+                    <img class="carrusel__img" src="assets/img/CARRU MINI 1.jpg" alt="#ValenLook · 1" loading="lazy">
+                    <img class="carrusel__img" src="assets/img/CARRU MINI 1-2.jpg" alt="#ValenLook · 2" loading="lazy">
+                    <img class="carrusel__img" src="assets/img/CARRU MINI 1-3.jpg" alt="#ValenLook · 3" loading="lazy">
+                    <img class="carrusel__img" src="assets/img/CARRU MINI 1-4.jpg" alt="#ValenLook · 4" loading="lazy">
+                    <img class="carrusel__img" src="assets/img/CARRU MINI 1-5.jpg" alt="#ValenLook · 5" loading="lazy">
+                    <img class="carrusel__img" src="assets/img/CARRU MINI 1-6.jpg" alt="#ValenLook · 6" loading="lazy">
+                    <img class="carrusel__img" src="assets/img/CARRU MINI 1-7.jpg" alt="#ValenLook · 7" loading="lazy">
+                    <img class="carrusel__img" src="assets/img/CARRU MINI 1-8.jpg" alt="#ValenLook · 8" loading="lazy">
+                  </div>
+                  <div class="carrusel__dots"></div>
+                  </div>
+                  <div class="app-view__masonry"><div class="media-item media-item--tall" data-caption="Body Surf UV">
+                    <video poster="assets/img/posters/REEL BODY SURF HQ.jpg" class="media-video" loop muted playsinline preload="none">
+                      <source src="assets/video/mini/REEL BODY SURF HQ.mp4" type="video/mp4">
+                    </video>
+                    <span class="media-badge">▶ video</span>
+                  </div><div class="media-item media-item--tall" data-caption="El diseño de la colección Mini Girl">
+                    <video poster="assets/img/posters/REEL COLECCION MINI GIRL HQ.jpg" class="media-video" loop muted playsinline preload="none">
+                      <source src="assets/video/mini/REEL COLECCION MINI GIRL HQ.mp4" type="video/mp4">
+                    </video>
+                    <span class="media-badge">▶ video</span>
+                  </div><div class="media-item media-item--tall" data-caption="Imposible elegir uno · 12 cuotas">
+                    <video poster="assets/img/posters/REEL 12 CUOTAS HQ.jpg" class="media-video" loop muted playsinline preload="none">
+                      <source src="assets/video/mini/REEL 12 CUOTAS HQ.mp4" type="video/mp4">
+                    </video>
+                    <span class="media-badge">▶ video</span>
+                  </div><div class="media-item media-item--tall" data-caption="Body Faldón">
+                    <video poster="assets/img/posters/REEL BODY FALDON HQ.jpg" class="media-video" loop muted playsinline preload="none">
+                      <source src="assets/video/mini/REEL BODY FALDON HQ.mp4" type="video/mp4">
+                    </video>
+                    <span class="media-badge">▶ video</span>
+                  </div><div class="media-item media-item--tall" data-caption="Volvieron los zuecos">
+                    <video poster="assets/img/posters/REEL ZUECOS.jpg" class="media-video" loop muted playsinline preload="none">
+                      <source src="assets/video/mini/REEL ZUECOS.mp4" type="video/mp4">
+                    </video>
+                    <span class="media-badge">▶ video</span>
+                  </div><div class="media-item media-item--tall" data-caption="Regalos de Navidad">
+                    <video poster="assets/img/posters/REEL REGALOS NAVIDAD.jpg" class="media-video" loop muted playsinline preload="none">
+                      <source src="assets/video/mini/REEL REGALOS NAVIDAD.mp4" type="video/mp4">
+                    </video>
+                    <span class="media-badge">▶ video</span>
+                  </div><div class="media-item media-item--tall" data-caption="Unboxing">
+                    <video poster="assets/img/posters/REEL UNBOXING.jpg" class="media-video" loop muted playsinline preload="none">
+                      <source src="assets/video/mini/REEL UNBOXING.mp4" type="video/mp4">
+                    </video>
+                    <span class="media-badge">▶ video</span>
+                  </div><div class="media-item media-item--tall" data-caption="Mensajes del grupo en diciembre">
+                    <video poster="assets/img/posters/REEL HUMOR DICIEMBRE.jpg" class="media-video" loop muted playsinline preload="none">
+                      <source src="assets/video/mini/REEL HUMOR DICIEMBRE.mp4" type="video/mp4">
+                    </video>
+                    <span class="media-etiqueta">Always On</span>
+                    <span class="media-badge">▶ video</span>
+                  </div><div class="media-item media-item--tall" data-caption="Figuritas del Mundial">
+                    <video poster="assets/img/posters/REEL MUNDIAL.jpg" class="media-video" loop muted playsinline preload="none">
+                      <source src="assets/video/mini/REEL MUNDIAL.mp4" type="video/mp4">
+                    </video>
+                    <span class="media-etiqueta">Always On</span>
+                    <span class="media-badge">▶ video</span>
+                  </div></div>
+                </div>
+              </section>
+
+              <section class="mn__pilar">
+                <h3 class="mn__titulo">02 · Tienda</h3>
+                <p class="mn__label">¿Qué hicimos?</p>
+                <p class="mn__que">Fotografía de producto y comunicación clara de beneficios y promociones, con piezas pensadas también para ads y performance.</p>
+                <div class="mn__contenido">
+                  <!-- TIENDA WEB (emula minianima.com.ar) — las fotos se cargan directo de la web.
+                       Para sumar un producto: copiá un <button class="tn__item">, cambiá data-temporada
+                       (invierno / verano), data-nombre y en data-fotos pegá las direcciones de las imágenes
+                       (en la web: clic derecho sobre la foto → "Copiar dirección de imagen").
+                       Si un producto se da de baja en la web, se oculta solo. -->
+                  <div class="tn">
+                    <div class="tn__browser">
+                      <span class="tn__browser-dots"><i></i><i></i><i></i></span>
+                      <span class="tn__browser-url">minianima.com.ar</span>
+                    </div>
+                    <div class="tn__web">
+                      <img loading="lazy" class="tn__banner" src="assets/img/mini/BANNER TIENDA.jpg" alt="Banner web de invierno · Mini Ánima">
+                      <div class="tn__tabs">
+                        <button class="tn__tab tn__tab--activo" data-temporada="invierno">Invierno</button>
+                        <button class="tn__tab" data-temporada="verano">Verano</button>
+                      </div>
+                      <div class="tn__grid">
+                      <button class="tn__item" data-temporada="invierno" data-nombre="Buzo Patagonia Rosa Vintage" data-fotos='["https://acdn-us.mitiendanube.com/stores/091/614/products/picsart_26-07-13_11-03-39-578-7c8ea806c3557d5c1a17839555055823-1024-1024.webp", "https://acdn-us.mitiendanube.com/stores/091/614/products/picsart_26-07-13_11-08-21-753-94d4aca1d6fef6791317839555060737-1024-1024.webp"]'>
+                        <img class="tn__item-img" src="https://acdn-us.mitiendanube.com/stores/091/614/products/picsart_26-07-13_11-03-39-578-7c8ea806c3557d5c1a17839555055823-480-0.webp" alt="Buzo Patagonia Rosa Vintage" loading="lazy" onerror="this.closest('.tn__item').remove()">
+                        <span class="tn__item-nombre">Buzo Patagonia Rosa Vintage</span>
+                      </button>
+                      <button class="tn__item" data-temporada="invierno" data-nombre="Campera Rústico Flamme Mint Grey" data-fotos='["https://acdn-us.mitiendanube.com/stores/091/614/products/picsart_25-09-17_14-40-26-180-e3ca41ad0e8578e86a17581325133885-1024-1024.webp", "https://acdn-us.mitiendanube.com/stores/091/614/products/picsart_26-02-27_15-22-29-089-0b6a9e0bb2e8a8f7e017754807545860-1024-1024.webp", "https://acdn-us.mitiendanube.com/stores/091/614/products/picsart_25-09-17_14-44-07-487-7ef231e72b7f474b9917581325133285-1024-1024.webp", "https://acdn-us.mitiendanube.com/stores/091/614/products/picsart_25-09-17_14-45-03-998-afd86796242679febf17581325133191-1024-1024.webp"]'>
+                        <img class="tn__item-img" src="https://acdn-us.mitiendanube.com/stores/091/614/products/picsart_25-09-17_14-40-26-180-e3ca41ad0e8578e86a17581325133885-480-0.webp" alt="Campera Rústico Flamme Mint Grey" loading="lazy" onerror="this.closest('.tn__item').remove()">
+                        <span class="tn__item-nombre">Campera Rústico Flamme Mint Grey</span>
+                      </button>
+                      <button class="tn__item" data-temporada="invierno" data-nombre="Chaleco College Gris" data-fotos='["https://acdn-us.mitiendanube.com/stores/091/614/products/picsart_26-02-05_13-29-37-946-ce7ff3605e5246bf2d17707415640759-1024-1024.webp", "https://acdn-us.mitiendanube.com/stores/091/614/products/picsart_26-02-26_15-03-06-564-78e89012ef69413b7a17724603936028-1024-1024.webp", "https://acdn-us.mitiendanube.com/stores/091/614/products/picsart_26-02-05_13-31-07-081-a10d4af9846c44134417707415654639-1024-1024.webp"]'>
+                        <img class="tn__item-img" src="https://acdn-us.mitiendanube.com/stores/091/614/products/picsart_26-02-05_13-29-37-946-ce7ff3605e5246bf2d17707415640759-480-0.webp" alt="Chaleco College Gris" loading="lazy" onerror="this.closest('.tn__item').remove()">
+                        <span class="tn__item-nombre">Chaleco College Gris</span>
+                      </button>
+                      <button class="tn__item" data-temporada="invierno" data-nombre="Buzo Plush Teddy Azul" data-fotos='["https://acdn-us.mitiendanube.com/stores/091/614/products/picsart_26-02-04_11-31-28-187-833e53810c5efb91ad17707290330701-1024-1024.webp", "https://acdn-us.mitiendanube.com/stores/091/614/products/picsart_26-02-26_15-00-29-766-d7e84a4626b966fdf517724596417825-1024-1024.webp", "https://acdn-us.mitiendanube.com/stores/091/614/products/picsart_26-02-04_11-42-45-006-1-cbe45b75f86e26b91817707290335376-1024-1024.webp"]'>
+                        <img class="tn__item-img" src="https://acdn-us.mitiendanube.com/stores/091/614/products/picsart_26-02-04_11-31-28-187-833e53810c5efb91ad17707290330701-480-0.webp" alt="Buzo Plush Teddy Azul" loading="lazy" onerror="this.closest('.tn__item').remove()">
+                        <span class="tn__item-nombre">Buzo Plush Teddy Azul</span>
+                      </button>
+                      <button class="tn__item" data-temporada="invierno" data-nombre="Leggings Plush Leopardo Rosa" data-fotos='["https://acdn-us.mitiendanube.com/stores/091/614/products/picsart_26-02-09_10-25-56-860-1bbb2b92fc4e4151a217708334087505-1024-1024.webp", "https://acdn-us.mitiendanube.com/stores/091/614/products/picsart_26-02-26_14-41-51-296-32e5a13acc231efa4317724586945283-1024-1024.webp", "https://acdn-us.mitiendanube.com/stores/091/614/products/picsart_26-02-09_10-27-28-926-aededdf701ad1d5ad617708334296630-1024-1024.webp"]'>
+                        <img class="tn__item-img" src="https://acdn-us.mitiendanube.com/stores/091/614/products/picsart_26-02-09_10-25-56-860-1bbb2b92fc4e4151a217708334087505-480-0.webp" alt="Leggings Plush Leopardo Rosa" loading="lazy" onerror="this.closest('.tn__item').remove()">
+                        <span class="tn__item-nombre">Leggings Plush Leopardo Rosa</span>
+                      </button>
+                      <button class="tn__item" data-temporada="invierno" data-nombre="Buzo Plush Princesa Animal Print" data-fotos='["https://acdn-us.mitiendanube.com/stores/091/614/products/picsart_26-02-19_18-48-12-598-8d5dcfb0a1b1fa34f617716004746213-1024-1024.webp", "https://acdn-us.mitiendanube.com/stores/091/614/products/picsart_26-02-26_14-36-43-102-83d62ea2396d4fd12d17724608402034-1024-1024.webp", "https://acdn-us.mitiendanube.com/stores/091/614/products/picsart_26-02-19_18-50-03-713-fe1ecec5993c7f62dc17716004739919-1024-1024.webp", "https://acdn-us.mitiendanube.com/stores/091/614/products/picsart_26-02-19_18-49-11-975-6361fcaa9b183de80e17716004738984-1024-1024.webp"]'>
+                        <img class="tn__item-img" src="https://acdn-us.mitiendanube.com/stores/091/614/products/picsart_26-02-19_18-48-12-598-8d5dcfb0a1b1fa34f617716004746213-480-0.webp" alt="Buzo Plush Princesa Animal Print" loading="lazy" onerror="this.closest('.tn__item').remove()">
+                        <span class="tn__item-nombre">Buzo Plush Princesa Animal Print</span>
+                      </button>
+                      <button class="tn__item" data-temporada="invierno" data-nombre="Buzo Plush Rex" data-fotos='["https://acdn-us.mitiendanube.com/stores/091/614/products/picsart_26-02-18_10-14-58-647-5a0e2ea0070a829bae17714365831129-1024-1024.webp", "https://acdn-us.mitiendanube.com/stores/091/614/products/foto-rex-jpg-eb37e7440e3faa154e17744555097663-1024-1024.webp", "https://acdn-us.mitiendanube.com/stores/091/614/products/picsart_26-02-18_11-37-30-896-5bf1387c639708e34417714365844110-1024-1024.webp"]'>
+                        <img class="tn__item-img" src="https://acdn-us.mitiendanube.com/stores/091/614/products/picsart_26-02-18_10-14-58-647-5a0e2ea0070a829bae17714365831129-480-0.webp" alt="Buzo Plush Rex" loading="lazy" onerror="this.closest('.tn__item').remove()">
+                        <span class="tn__item-nombre">Buzo Plush Rex</span>
+                      </button>
+                      <button class="tn__item" data-temporada="invierno" data-nombre="Jogger Classic Frisa Azul Marino" data-fotos='["https://acdn-us.mitiendanube.com/stores/091/614/products/picsart_26-02-23_12-36-33-302-4880f3df8b9c2892ac17724640267838-1024-1024.webp", "https://acdn-us.mitiendanube.com/stores/091/614/products/picsart_26-02-26_15-13-30-969-e1407795e1d0f7a77917724639593108-1024-1024.webp", "https://acdn-us.mitiendanube.com/stores/091/614/products/picsart_26-02-23_12-42-54-846-b6d90dd809059ca43c17724640269914-1024-1024.webp", "https://acdn-us.mitiendanube.com/stores/091/614/products/picsart_26-02-23_12-37-43-474-9672f686e325d7978417724640268298-1024-1024.webp"]'>
+                        <img class="tn__item-img" src="https://acdn-us.mitiendanube.com/stores/091/614/products/picsart_26-02-23_12-36-33-302-4880f3df8b9c2892ac17724640267838-480-0.webp" alt="Jogger Classic Frisa Azul Marino" loading="lazy" onerror="this.closest('.tn__item').remove()">
+                        <span class="tn__item-nombre">Jogger Classic Frisa Azul Marino</span>
+                      </button>
+                      <button class="tn__item" data-temporada="verano" style="display:none;" data-nombre="Poncho Towell Azul Aero" data-fotos='["https://acdn-us.mitiendanube.com/stores/091/614/products/sku-05314-fp-d5e3c2609c43de66e217872422399303-1024-1024.webp", "https://acdn-us.mitiendanube.com/stores/091/614/products/20260814_112536-41ee65f631d17f341a17872402043830-1024-1024.webp", "https://acdn-us.mitiendanube.com/stores/091/614/products/flechas-ponchos-lisos-3-4d64906be11d636f8817875834305001-1024-1024.webp", "https://acdn-us.mitiendanube.com/stores/091/614/products/sku-05314-f2-5100c5b648c4e0872e17872422405643-1024-1024.webp"]'>
+                        <img class="tn__item-img" src="https://acdn-us.mitiendanube.com/stores/091/614/products/sku-05314-fp-d5e3c2609c43de66e217872422399303-480-0.webp" alt="Poncho Towell Azul Aero" loading="lazy" onerror="this.closest('.tn__item').remove()">
+                        <span class="tn__item-nombre">Poncho Towell Azul Aero</span>
+                      </button>
+                      <button class="tn__item" data-temporada="verano" style="display:none;" data-nombre="Zueco Beach Rosa Glitter" data-fotos='["https://acdn-us.mitiendanube.com/stores/091/614/products/picsart_26-09-08_11-38-47-897-391c12e204819c729817888926843299-1024-1024.webp", "https://acdn-us.mitiendanube.com/stores/091/614/products/picsart_26-09-08_11-47-04-594-d0e847e88b28fcbdc417888926845687-1024-1024.webp", "https://acdn-us.mitiendanube.com/stores/091/614/products/picsart_26-09-08_11-42-00-390-132bc6889450fb17a517888926845719-1024-1024.webp", "https://acdn-us.mitiendanube.com/stores/091/614/products/picsart_26-09-08_11-44-46-080-85c79af3091845d69017888926844642-1024-1024.webp"]'>
+                        <img class="tn__item-img" src="https://acdn-us.mitiendanube.com/stores/091/614/products/picsart_26-09-08_11-38-47-897-391c12e204819c729817888926843299-480-0.webp" alt="Zueco Beach Rosa Glitter" loading="lazy" onerror="this.closest('.tn__item').remove()">
+                        <span class="tn__item-nombre">Zueco Beach Rosa Glitter</span>
+                      </button>
+                      <button class="tn__item" data-temporada="verano" style="display:none;" data-nombre="Body Surf UV · Tropical Bloom" data-fotos='["https://acdn-us.mitiendanube.com/stores/091/614/products/body-surf-2-7fb3db812b1a654ee517846327755830-1024-1024.webp", "https://acdn-us.mitiendanube.com/stores/091/614/products/20260814_1307140-364307f9dc4a6d697b17872392791985-1024-1024.webp", "https://acdn-us.mitiendanube.com/stores/091/614/products/flecha-bikini-active-6-6e3d8ab48a02514a0117872392910769-1024-1024.webp", "https://acdn-us.mitiendanube.com/stores/091/614/products/sku-05231-f2-41217962b09716d0c317844051718878-1024-1024.webp", "https://acdn-us.mitiendanube.com/stores/091/614/products/sku-05231-f3-f90d3a9f28f491707217846328084188-1024-1024.webp", "https://acdn-us.mitiendanube.com/stores/091/614/products/sku-05231-f4-936439cd01aad26c7517844051718884-1024-1024.webp"]'>
+                        <img class="tn__item-img" src="https://acdn-us.mitiendanube.com/stores/091/614/products/body-surf-2-7fb3db812b1a654ee517846327755830-480-0.webp" alt="Body Surf UV · Tropical Bloom" loading="lazy" onerror="this.closest('.tn__item').remove()">
+                        <span class="tn__item-nombre">Body Surf UV · Tropical Bloom</span>
+                      </button>
+                      <button class="tn__item" data-temporada="verano" style="display:none;" data-nombre="Vestido Flores Aqua" data-fotos='["https://acdn-us.mitiendanube.com/stores/091/614/products/picsart_26-08-20_21-12-39-222-dcf30658de1ce0b07d17873137667980-1024-1024.webp", "https://acdn-us.mitiendanube.com/stores/091/614/products/picsart_26-08-20_21-13-41-172-effc969ec4ce9bc2ff17873137671035-1024-1024.webp"]'>
+                        <img class="tn__item-img" src="https://acdn-us.mitiendanube.com/stores/091/614/products/picsart_26-08-20_21-12-39-222-dcf30658de1ce0b07d17873137667980-480-0.webp" alt="Vestido Flores Aqua" loading="lazy" onerror="this.closest('.tn__item').remove()">
+                        <span class="tn__item-nombre">Vestido Flores Aqua</span>
+                      </button>
+                      <button class="tn__item" data-temporada="verano" style="display:none;" data-nombre="Camisa Rayada Camel" data-fotos='["https://acdn-us.mitiendanube.com/stores/091/614/products/picsart_26-08-20_09-25-15-063-f09f581979c0bd1bbf17872381764642-1024-1024.webp", "https://acdn-us.mitiendanube.com/stores/091/614/products/20260813_122052-1-35990e1409b3d3351e17873232348771-1024-1024.webp", "https://acdn-us.mitiendanube.com/stores/091/614/products/picsart_26-08-20_09-29-01-846-87a8f6dd523e8da89217872381764104-1024-1024.webp"]'>
+                        <img class="tn__item-img" src="https://acdn-us.mitiendanube.com/stores/091/614/products/picsart_26-08-20_09-25-15-063-f09f581979c0bd1bbf17872381764642-480-0.webp" alt="Camisa Rayada Camel" loading="lazy" onerror="this.closest('.tn__item').remove()">
+                        <span class="tn__item-nombre">Camisa Rayada Camel</span>
+                      </button>
+                      <button class="tn__item" data-temporada="verano" style="display:none;" data-nombre="Short Microfibra Butterfly Celeste" data-fotos='["https://acdn-us.mitiendanube.com/stores/091/614/products/picsart_25-08-13_10-15-52-468-cce5bebe99fe124b6e17550993586214-1024-1024.webp", "https://acdn-us.mitiendanube.com/stores/091/614/products/20260813_112208-1-74153c87f111a3440e17872411027435-1024-1024.webp", "https://acdn-us.mitiendanube.com/stores/091/614/products/shorts-3-5b1be4137faa6b5b4417557832246296-1024-1024.webp", "https://acdn-us.mitiendanube.com/stores/091/614/products/picsart_25-08-13_10-21-34-891-6f8eeefdc7937fd04917550993646564-1024-1024.webp"]'>
+                        <img class="tn__item-img" src="https://acdn-us.mitiendanube.com/stores/091/614/products/picsart_25-08-13_10-15-52-468-cce5bebe99fe124b6e17550993586214-480-0.webp" alt="Short Microfibra Butterfly Celeste" loading="lazy" onerror="this.closest('.tn__item').remove()">
+                        <span class="tn__item-nombre">Short Microfibra Butterfly Celeste</span>
+                      </button>
+                      <button class="tn__item" data-temporada="verano" style="display:none;" data-nombre="Ojota Mini Glitter Fucsia" data-fotos='["https://acdn-us.mitiendanube.com/stores/091/614/products/picsart_25-08-19_11-23-25-017-9d460462e8197478da17556889037064-1024-1024.webp", "https://acdn-us.mitiendanube.com/stores/091/614/products/picsart_25-09-02_08-40-03-752-196e6af381751eb60b17573413334573-1024-1024.webp", "https://acdn-us.mitiendanube.com/stores/091/614/products/ojotas-3-5360c4dec5b079c49017573413582136-1024-1024.webp", "https://acdn-us.mitiendanube.com/stores/091/614/products/picsart_25-08-19_11-29-16-929-7179b51e8caa589dba17556889033479-1024-1024.webp", "https://acdn-us.mitiendanube.com/stores/091/614/products/picsart_25-08-19_11-27-57-285-a75568a1da1d2df01f17556889033844-1024-1024.webp", "https://acdn-us.mitiendanube.com/stores/091/614/products/picsart_25-08-19_11-26-09-480-6f3d9346b123d211e817556889034086-1024-1024.webp"]'>
+                        <img class="tn__item-img" src="https://acdn-us.mitiendanube.com/stores/091/614/products/picsart_25-08-19_11-23-25-017-9d460462e8197478da17556889037064-480-0.webp" alt="Ojota Mini Glitter Fucsia" loading="lazy" onerror="this.closest('.tn__item').remove()">
+                        <span class="tn__item-nombre">Ojota Mini Glitter Fucsia</span>
+                      </button>
+                      <button class="tn__item" data-temporada="verano" style="display:none;" data-nombre="Set Remerón + Biker MDP Girl" data-fotos='["https://acdn-us.mitiendanube.com/stores/091/614/products/picsart_26-09-03_12-09-51-906-3c5127d1d4733ed70117897504374192-1024-1024.webp", "https://acdn-us.mitiendanube.com/stores/091/614/products/picsart_26-09-03_12-05-42-279-94404390ba573d895b17897504374553-1024-1024.webp", "https://acdn-us.mitiendanube.com/stores/091/614/products/picsart_26-09-03_12-12-59-686-cb7c525cb89905459817897504380533-1024-1024.webp"]'>
+                        <img class="tn__item-img" src="https://acdn-us.mitiendanube.com/stores/091/614/products/picsart_26-09-03_12-09-51-906-3c5127d1d4733ed70117897504374192-480-0.webp" alt="Set Remerón + Biker MDP Girl" loading="lazy" onerror="this.closest('.tn__item').remove()">
+                        <span class="tn__item-nombre">Set Remerón + Biker MDP Girl</span>
+                      </button>
+                      <button class="tn__item" data-temporada="verano" style="display:none;" data-nombre="Pijama Rayado Jade" data-fotos='["https://acdn-us.mitiendanube.com/stores/091/614/products/picsart_26-10-19_12-25-37-596-7b2c4c0dd923fc787517924264309070-1024-1024.webp", "https://acdn-us.mitiendanube.com/stores/091/614/products/picsart_26-10-19_12-30-56-436-fa8a8d6e58e46ad42517924264308525-1024-1024.webp", "https://acdn-us.mitiendanube.com/stores/091/614/products/picsart_26-10-19_12-32-26-383-be1ca8796ff586289f17924264305494-1024-1024.webp"]'>
+                        <img class="tn__item-img" src="https://acdn-us.mitiendanube.com/stores/091/614/products/picsart_26-10-19_12-25-37-596-7b2c4c0dd923fc787517924264309070-480-0.webp" alt="Pijama Rayado Jade" loading="lazy" onerror="this.closest('.tn__item').remove()">
+                        <span class="tn__item-nombre">Pijama Rayado Jade</span>
+                      </button>
+                      <button class="tn__item" data-temporada="verano" style="display:none;" data-nombre="Buzo Palmera + Bermuda Recortes Jade" data-fotos='["https://acdn-us.mitiendanube.com/stores/091/614/products/picsart_26-12-02_11-01-01-702-1-5f4dbc8d614f6ee69617968227547993-1024-1024.webp"]'>
+                        <img class="tn__item-img" src="https://acdn-us.mitiendanube.com/stores/091/614/products/picsart_26-12-02_11-01-01-702-1-5f4dbc8d614f6ee69617968227547993-480-0.webp" alt="Buzo Palmera + Bermuda Recortes Jade" loading="lazy" onerror="this.closest('.tn__item').remove()">
+                        <span class="tn__item-nombre">Buzo Palmera + Bermuda Recortes Jade</span>
+                      </button>
+                      </div>
+                      <p class="tn__credito">Diseño de banner, foto de producto, edición y placas: Jaz</p>
+                    </div>
+                  </div>
+                </div>
+              </section>
+
+            </div>
+          </div>
+
+          <!-- APP: LOLET BIKINIS -->
+          <div class="phone-app-view" id="app-lolet" style="display:none;">
+            <div class="app-view__header app-view__header--lolet">
+              <button class="app-view__back" onclick="volverHome()">← volver</button>
+            </div>
+            <div class="app-view__scroll mn">
+              <div class="app-view__hero app-view__hero--lolet">
+                <img loading="lazy" src="assets/img/LOGO LOLET.png" alt="Lolet Bikinis" class="app-view__hero-logo">
+              </div>
+              <div class="app-view__meta">
+                <p class="app-view__tag">FOTOGRAFÍA · PRODUCCIÓN DE CONTENIDO · 2024–2025</p>
+                <p class="app-view__proyecto-title">Swimwear · Freelance</p>
+                <p class="app-view__proyecto-desc">Producción visual y contenido para una marca independiente de bikinis.</p>
+              </div>
+
+              <!-- FLASHES LOLET: lo primero que tiene que saber un recruiter (avanzan solos; tap izq/der) -->
+              <div class="cz-intro">
+                  <div class="cz cz--lolet">
+                    <div class="cz__progress"><i></i><i></i><i></i><i></i></div>
+                    <div class="cz__slide cz__slide--concepto">
+                      <p class="cz__num">01 · Lolet</p>
+                      <p class="cz__frase"><span>Lolet Bikinis.</span><span>Swimwear independiente.</span><span>Verano 2024–2025.</span></p>
+                      <p class="cz__nota">Emprendimiento de moda de verano en crecimiento. Proyecto freelance.</p>
+                    </div>
+                    <div class="cz__slide">
+                      <p class="cz__num">02 · Desafío</p>
+                      <p class="cz__big">40</p>
+                      <p class="cz__big-sub">productos sin fotos en la tienda online</p>
+                      <p class="cz__nota">Y una temporada de tres meses que necesitaba contenido constante.</p>
+                    </div>
+                    <div class="cz__slide">
+                      <p class="cz__num">03 · Qué hice</p>
+                      <div class="cz__tags"><span>Fotografía de producto</span><span>Fotografía y video</span><span>Edición</span><span>Banco de contenido</span><span>Piezas para redes</span></div>
+                      <p class="cz__nota">Fotografié los 40 productos y, con ese material, armé un banco de contenido: carruseles, historias y videos.</p>
+                    </div>
+                    <div class="cz__slide">
+                      <p class="cz__num">04 · Resultado</p>
+                      <p class="cz__big cz__big--chico">3 meses cubiertos</p>
+                      <p class="cz__big-sub">de temporada con un solo banco de contenido</p>
+                      <p class="cz__nota">Los 40 productos cargados en la tienda y piezas listas para feed, historias y reels.</p>
+                    </div>
+                    <button class="cz__tap cz__tap--izq" aria-label="anterior"></button>
+                    <button class="cz__tap cz__tap--der" aria-label="siguiente"></button>
+                  </div>
+              </div>
+
+              <section class="mn__pilar">
+                <h3 class="mn__titulo">01 · Producto en foco</h3>
+                <p class="mn__label">¿Qué hice?</p>
+                <p class="mn__que">Hice la fotografía y el video de temporada, la foto de producto de 40 artículos y edité todo el material: un banco de fotos y clips para feed, historias y reels.</p>
+                <div class="mn__contenido">
+                  <div class="stories-bar" data-app="lolet" data-sin-audio>
+                <button class="story-circle" data-slides='[
+                  {"tipo":"foto","src":"assets/img/lolet/HISTORIA MISTIC 1.jpg"},
+                  {"tipo":"foto","src":"assets/img/lolet/HISTORIA MISTIC 2.jpg"},
+                  {"tipo":"foto","src":"assets/img/lolet/HISTORIA MISTIC 3.jpg"},
+                  {"tipo":"foto","src":"assets/img/lolet/HISTORIA MISTIC 4.jpg"},
+                  {"tipo":"foto","src":"assets/img/lolet/HISTORIA MISTIC 5.jpg"}
+                ]'>
+                  <img loading="lazy" src="assets/img/lolet/HISTORIA MISTIC 1.jpg" alt="Estampa Mistic">
+                </button>
+                <button class="story-circle" data-slides='[
+                  {"tipo":"video","src":"assets/video/lolet/HISTORIA TAI VIDEO.mp4"},
+                  {"tipo":"foto","src":"assets/img/lolet/HISTORIA TAI 1.jpg"},
+                  {"tipo":"foto","src":"assets/img/lolet/HISTORIA TAI 2.jpg"}
+                ]'>
+                  <img loading="lazy" src="assets/img/lolet/HISTORIA TAI 2.jpg" alt="Estampa Tai">
+                </button>
+                <button class="story-circle" data-slides='[
+                  {"tipo":"video","src":"assets/video/lolet/HISTORIA AZUL VIDEO.mp4"},
+                  {"tipo":"foto","src":"assets/img/lolet/HISTORIA AZUL 1.jpg"},
+                  {"tipo":"foto","src":"assets/img/lolet/HISTORIA AZUL 2.jpg"},
+                  {"tipo":"foto","src":"assets/img/lolet/HISTORIA AZUL 3.jpg"}
+                ]'>
+                  <img loading="lazy" src="assets/img/lolet/HISTORIA AZUL 1.jpg" alt="Azul">
+                </button>
+                <button class="story-circle" data-slides='[
+                  {"tipo":"foto","src":"assets/img/lolet/HISTORIA GORRAS.jpg"}
+                ]'>
+                  <img loading="lazy" src="assets/img/lolet/HISTORIA GORRAS.jpg" alt="Gorras">
+                </button>
+                  </div>
+                  <div class="carrusel" data-carrusel="lolet-azul">
+                  <div class="carrusel__track">
+                    <img class="carrusel__img" src="assets/img/lolet/CARRU AZUL 1.jpg" alt="Bikini azul 2 en 1 · 1" loading="lazy">
+                    <img class="carrusel__img" src="assets/img/lolet/CARRU AZUL 2.jpg" alt="Bikini azul 2 en 1 · 2" loading="lazy">
+                    <img class="carrusel__img" src="assets/img/lolet/CARRU AZUL 3.jpg" alt="Bikini azul 2 en 1 · 3" loading="lazy">
+                    <img class="carrusel__img" src="assets/img/lolet/CARRU AZUL 4.jpg" alt="Bikini azul 2 en 1 · 4" loading="lazy">
+                    <img class="carrusel__img" src="assets/img/lolet/CARRU AZUL 5.jpg" alt="Bikini azul 2 en 1 · 5" loading="lazy">
+                  </div>
+                  <div class="carrusel__dots"></div>
+                  </div>
+                  <div class="carrusel" data-carrusel="lolet-cairo">
+                  <div class="carrusel__track">
+                    <img class="carrusel__img" src="assets/img/lolet/CARRU CAIRO 1.jpg" alt="Cairo · 1" loading="lazy">
+                    <img class="carrusel__img" src="assets/img/lolet/CARRU CAIRO 2.jpg" alt="Cairo · 2" loading="lazy">
+                    <img class="carrusel__img" src="assets/img/lolet/CARRU CAIRO 3.jpg" alt="Cairo · 3" loading="lazy">
+                    <img class="carrusel__img" src="assets/img/lolet/CARRU CAIRO 4.jpg" alt="Cairo · 4" loading="lazy">
+                    <img class="carrusel__img" src="assets/img/lolet/CARRU CAIRO 5.jpg" alt="Cairo · 5" loading="lazy">
+                  </div>
+                  <div class="carrusel__dots"></div>
+                  </div>
+                  <div class="carrusel" data-carrusel="lolet-fusion">
+                  <div class="carrusel__track">
+                    <img class="carrusel__img" src="assets/img/lolet/CARRU FUSION 1.jpg" alt="Corpiño Fusión · 1" loading="lazy">
+                    <img class="carrusel__img" src="assets/img/lolet/CARRU FUSION 2.jpg" alt="Corpiño Fusión · 2" loading="lazy">
+                    <img class="carrusel__img" src="assets/img/lolet/CARRU FUSION 3.jpg" alt="Corpiño Fusión · 3" loading="lazy">
+                    <img class="carrusel__img" src="assets/img/lolet/CARRU FUSION 4.jpg" alt="Corpiño Fusión · 4" loading="lazy">
+                  </div>
+                  <div class="carrusel__dots"></div>
+                  </div>
+                </div>
+              </section>
+
+            </div>
+          </div>
+
+          <!-- APP: FARMACIAS DEL PUERTO -->
+          <div class="phone-app-view" id="app-farmacias" style="display:none;">
+            <div class="app-view__header app-view__header--farmacias">
+              <button class="app-view__back" onclick="volverHome()">← volver</button>
+            </div>
+            <div class="app-view__scroll mn">
+              <div class="app-view__hero app-view__hero--farmacias">
+                <img loading="lazy" src="assets/img/LOGO PUERTO.png" alt="Farmacias del Puerto" class="app-view__hero-logo">
+              </div>
+              <div class="app-view__meta">
+                <p class="app-view__tag">SOCIAL MEDIA · DISEÑO · 2026</p>
+                <p class="app-view__proyecto-title">Cadena de Farmacias</p>
+                <p class="app-view__proyecto-desc">Gestión de redes dentro de una identidad ya establecida. Contenido de promociones para PDV y adaptación a RRSS.</p>
+              </div>
+
+              <!-- FLASHES DEL PUERTO: lo primero que tiene que saber un recruiter (avanzan solos; tap izq/der) -->
+              <div class="cz-intro">
+                  <div class="cz cz--puerto">
+                    <div class="cz__progress"><i></i><i></i><i></i><i></i><i></i></div>
+                    <div class="cz__slide cz__slide--concepto">
+                      <p class="cz__num">01 · Farmacias del Puerto</p>
+                      <p class="cz__frase"><span>4 sucursales.</span><span>26 años.</span><span>Una identidad ya armada.</span></p>
+                      <p class="cz__nota">Cadena de farmacias y perfumerías de Mar del Plata.</p>
+                    </div>
+                    <div class="cz__slide">
+                      <p class="cz__num">02 · Desafío</p>
+                      <p class="cz__big cz__big--chico">Más que promos</p>
+                      <p class="cz__big-sub">un feed que solo mostraba ofertas</p>
+                      <p class="cz__nota">Darle a la marca contenido propio y cercano sin salir de su identidad.</p>
+                    </div>
+                    <div class="cz__slide">
+                      <p class="cz__num">03 · Qué hago</p>
+                      <div class="cz__tags"><span>Redes</span><span>Promos mensuales</span><span>Historias</span><span>Reels propios</span><span>Piezas para PDV</span></div>
+                      <p class="cz__nota">Planificación y diseño mensual dentro de la identidad de la marca, y contenido de valor con reels y presencia en el orgánico.</p>
+                    </div>
+                    <div class="cz__slide">
+                      <p class="cz__num">04 · Resultado</p>
+                      <p class="cz__big">+11 mil</p>
+                      <p class="cz__big-sub">seguidores orgánicos</p>
+                      <p class="cz__nota">Sin pauta paga. Comunidad local: el 80% es de Mar del Plata.</p>
+                    </div>
+                    <div class="cz__slide">
+                      <p class="cz__num">05 · Resultado</p>
+                      <p class="cz__big cz__big--chico">De 2 días a 2 minutos</p>
+                      <p class="cz__big-sub">la cartelería mensual, automatizada con IA</p>
+                      <p class="cz__nota">Un flujo que lee el PDF de la campaña, arma los carteles en Illustrator y los valida contra el original.</p>
+                    </div>
+                    <button class="cz__tap cz__tap--izq" aria-label="anterior"></button>
+                    <button class="cz__tap cz__tap--der" aria-label="siguiente"></button>
+                  </div>
+              </div>
+
+              <section class="mn__pilar">
+                <h3 class="mn__titulo">01 · Redes con estrategia</h3>
+                <p class="mn__label">¿Qué hice?</p>
+                <p class="mn__que">Planificación y diseño mensual de redes dentro de una identidad ya establecida: campañas de promos, contenido de valor y fechas propias de la marca.</p>
+                <div class="mn__contenido">
+                  <div class="stories-bar" data-app="puerto">
+                <button class="story-circle" data-slides='[
+                  {"tipo":"foto","src":"assets/img/puerto/HISTORIA DICIEMBRE 6.jpg"},
+                  {"tipo":"foto","src":"assets/img/puerto/HISTORIA DICIEMBRE 1.jpg"},
+                  {"tipo":"foto","src":"assets/img/puerto/HISTORIA DICIEMBRE 2.jpg"},
+                  {"tipo":"foto","src":"assets/img/puerto/HISTORIA DICIEMBRE 3.jpg"},
+                  {"tipo":"foto","src":"assets/img/puerto/HISTORIA DICIEMBRE 4.jpg"},
+                  {"tipo":"foto","src":"assets/img/puerto/HISTORIA DICIEMBRE 5.jpg"}
+                ]'>
+                  <img loading="lazy" src="assets/img/puerto/HISTORIA DICIEMBRE 6.jpg" alt="Historias promos diciembre">
+                </button>
+                  </div>
+                  <div class="carrusel" data-carrusel="puerto-diciembre">
+                  <div class="carrusel__track">
+                    <img class="carrusel__img" src="assets/img/puerto/POST DICIEMBRE 2.jpg" alt="Promos diciembre · 1" loading="lazy">
+                    <img class="carrusel__img" src="assets/img/puerto/POST DICIEMBRE 3.jpg" alt="Promos diciembre · 2" loading="lazy">
+                    <img class="carrusel__img" src="assets/img/puerto/POST DICIEMBRE 4.jpg" alt="Promos diciembre · 3" loading="lazy">
+                    <img class="carrusel__img" src="assets/img/puerto/POST DICIEMBRE 5.jpg" alt="Promos diciembre · 4" loading="lazy">
+                    <img class="carrusel__img" src="assets/img/puerto/POST DICIEMBRE 6.jpg" alt="Promos diciembre · 5" loading="lazy">
+                    <img class="carrusel__img" src="assets/img/puerto/POST DICIEMBRE 7.jpg" alt="Promos diciembre · 6" loading="lazy">
+                    <img class="carrusel__img" src="assets/img/puerto/POST DICIEMBRE 1.jpg" alt="Promos diciembre · 7" loading="lazy">
+                  </div>
+                  <div class="carrusel__dots"></div>
+                  </div>
+                  <div class="carrusel" data-carrusel="puerto-rutina">
+                  <div class="carrusel__track">
+                    <img class="carrusel__img" src="assets/img/puerto/CARRU RUTINA 1.jpg" alt="Hagamos tu rutina más simple · 1" loading="lazy">
+                    <img class="carrusel__img" src="assets/img/puerto/CARRU RUTINA 2.jpg" alt="Hagamos tu rutina más simple · 2" loading="lazy">
+                    <img class="carrusel__img" src="assets/img/puerto/CARRU RUTINA 3.jpg" alt="Hagamos tu rutina más simple · 3" loading="lazy">
+                    <img class="carrusel__img" src="assets/img/puerto/CARRU RUTINA 4.jpg" alt="Hagamos tu rutina más simple · 4" loading="lazy">
+                    <img class="carrusel__img" src="assets/img/puerto/CARRU RUTINA 5.jpg" alt="Hagamos tu rutina más simple · 5" loading="lazy">
+                    <img class="carrusel__img" src="assets/img/puerto/CARRU RUTINA 6.jpg" alt="Hagamos tu rutina más simple · 6" loading="lazy">
+                  </div>
+                  <div class="carrusel__dots"></div>
+                  </div>
+                  <div class="carrusel" data-carrusel="puerto-aniversario">
+                  <div class="carrusel__track">
+                    <img class="carrusel__img" src="assets/img/puerto/CARRU ANIVERSARIO 1.jpg" alt="Aniversario 26 años · 1" loading="lazy">
+                    <img class="carrusel__img" src="assets/img/puerto/CARRU ANIVERSARIO 2.jpg" alt="Aniversario 26 años · 2" loading="lazy">
+                    <img class="carrusel__img" src="assets/img/puerto/CARRU ANIVERSARIO 3.jpg" alt="Aniversario 26 años · 3" loading="lazy">
+                    <img class="carrusel__img" src="assets/img/puerto/CARRU ANIVERSARIO 4.jpg" alt="Aniversario 26 años · 4" loading="lazy">
+                  </div>
+                  <div class="carrusel__dots"></div>
+                  </div>
+                  <div class="carrusel" data-carrusel="puerto-retira">
+                  <div class="carrusel__track">
+                    <img class="carrusel__img" src="assets/img/puerto/CARRU RETIRA 1.jpg" alt="Retirá tu pedido por caja · 1" loading="lazy">
+                    <img class="carrusel__img" src="assets/img/puerto/CARRU RETIRA 2.jpg" alt="Retirá tu pedido por caja · 2" loading="lazy">
+                    <img class="carrusel__img" src="assets/img/puerto/CARRU RETIRA 3.jpg" alt="Retirá tu pedido por caja · 3" loading="lazy">
+                  </div>
+                  <div class="carrusel__dots"></div>
+                  </div>
+                  <div class="app-view__masonry"><div class="media-item media-item--tall" data-caption="No necesitás 20 productos">
+                    <video poster="assets/img/posters/REEL 20 PRODUCTOS HQ.jpg" class="media-video" loop muted playsinline preload="none">
+                      <source src="assets/video/puerto/REEL 20 PRODUCTOS HQ.mp4" type="video/mp4">
+                    </video>
+                    <span class="media-badge">▶ video</span>
+                  </div><div class="media-item media-item--tall" data-caption="Hay algo que no te puede faltar en el bolso">
+                    <video poster="assets/img/posters/REEL BOLSO HQ.jpg" class="media-video" loop muted playsinline preload="none">
+                      <source src="assets/video/puerto/REEL BOLSO HQ.mp4" type="video/mp4">
+                    </video>
+                    <span class="media-badge">▶ video</span>
+                  </div><div class="media-item media-item--tall" data-caption="Pedido por WhatsApp">
+                    <video poster="assets/img/posters/PEDIDO POR WHATSAPP.jpg" class="media-video" loop muted playsinline preload="none">
+                      <source src="assets/video/puerto/PEDIDO POR WHATSAPP.mp4" type="video/mp4">
+                    </video>
+                    <span class="media-badge">▶ video</span>
+                  </div><div class="media-item media-item--tall" data-caption="Tu perfume favorito con 20% off">
+                    <video poster="assets/img/posters/PERFUME 20OFF.jpg" class="media-video" loop muted playsinline preload="none">
+                      <source src="assets/video/puerto/PERFUME 20OFF.mp4" type="video/mp4">
+                    </video>
+                    <span class="media-badge">▶ video</span>
+                  </div></div>
+                </div>
+              </section>
+
+              <section class="mn__pilar">
+                <h3 class="mn__titulo">02 · Lab</h3>
+                <p class="mn__label">¿Qué hice?</p>
+                <p class="mn__que">Exploración de nuevas formas de trabajo y de contenido: automatizar la cartelería mensual para ganar tiempo para lo creativo.</p>
+                <div class="mn__contenido">
+                  <!-- FLASHES LAB: cartelería mensual automatizada. Cada placa: primero el texto (contexto), después la animación.
+                       Los productos y descuentos de la animación son de ejemplo. Duración por placa: data-duracion (ms). -->
+                  <div class="cz cz--puerto cz--lab" data-duracion="12000">
+                    <div class="cz__progress"><i></i><i></i><i></i><i></i><i></i><i></i></div>
+
+                    <div class="cz__slide cz__slide--concepto">
+                      <p class="cz__num">01 · Lab · Cartelería mensual</p>
+                      <p class="cz__frase"><span>Cada mes,</span><span>una campaña nueva.</span><span>Toda la cartelería, otra vez.</span></p>
+                      <p class="cz__nota">Las promos cambian todos los meses y los carteles de las sucursales se actualizaban uno por uno: dos días de trabajo. Así funciona el flujo con IA que lo resuelve.</p>
+                    </div>
+
+                    <div class="cz__slide lb-paso">
+                      <p class="cz__num">02 · Paso 1</p>
+                      <div class="lb-txt"><h4>Llega la promo del mes</h4><p>La campaña llega en PDF. El flujo la lee y entiende las promos mensuales: cada producto, su descuento y la vigencia.</p></div>
+                      <div class="lb-escena">
+                        <div class="lb-pdf">
+                          <div class="lb-pdf__head"><b>PROMOS DEL MES</b><span>PDF</span></div>
+                          <div class="lb-pdf__fila"><span>Protectores solares</span><b>2x1</b></div>
+                          <div class="lb-pdf__fila"><span>Perfumes seleccionados</span><b>20% OFF</b></div>
+                          <div class="lb-pdf__fila"><span>Dermocosmética</span><b>3 cuotas</b></div>
+                          <div class="lb-pdf__fila"><span>Maquillaje</span><b>15% OFF</b></div>
+                          <div class="lb-pdf__pie">Vigencia: del 1 al 31 del mes</div>
+                          <i class="lb-pdf__scan"></i>
+                        </div>
+                        <p class="lb-resumen">4 promos · 1 vigencia leídas</p>
+                      </div>
+                    </div>
+
+                    <div class="cz__slide lb-paso">
+                      <p class="cz__num">03 · Paso 2</p>
+                      <div class="lb-txt"><h4>Directo a la cartelería</h4><p>Con las promos entendidas, va directo a armar los carteles. Los cruza con los de otros meses para ver qué promos puede duplicar en vez de hacerlas de cero.</p></div>
+                      <div class="lb-escena">
+                        <div class="lb-cruce">
+                          <div class="lb-cart lb-cart--ok"><div class="lb-cart__p"><b>2x1</b><span>solares</span></div><em>se mantiene</em></div>
+                          <div class="lb-cart lb-cart--act"><div class="lb-cart__p"><b><s>15%</s><ins>20%</ins></b><span>perfumes</span></div><em>se actualiza</em></div>
+                          <div class="lb-cart lb-cart--copia"><div class="lb-cart__p"><b>3 cuotas</b><span>dermo</span><u>de otro mes</u></div><em>se duplica</em></div>
+                          <div class="lb-cart lb-cart--nuevo"><div class="lb-cart__p"><b>15%</b><span>maquillaje</span></div><em>nueva</em></div>
+                          <div class="lb-cart lb-cart--sale"><div class="lb-cart__p"><b>30%</b><span>vencida</span></div><em>sale</em></div>
+                          <div class="lb-cart lb-cart--ok"><div class="lb-cart__p"><b>Envío</b><span>gratis</span></div><em>se mantiene</em></div>
+                        </div>
+                      </div>
+                    </div>
+
+                    <div class="cz__slide lb-paso">
+                      <p class="cz__num">04 · Paso 3</p>
+                      <div class="lb-txt"><h4>Las promos nuevas</h4><p>Arma el .ai del mes cartel por cartel. En las promos nuevas deja el espacio para la foto y pasa los links de las imágenes para completarlas.</p></div>
+                      <div class="lb-escena">
+                        <div class="lb-ai">
+                          <div class="lb-ai__barra"><span class="lb-ai__logo">Ai</span><span>carteleria_mes.ai @ 25%</span></div>
+                          <div class="lb-ai__cuerpo">
+                            <div class="lb-ai__tools"><i></i><i></i><i></i><i></i><i></i></div>
+                            <div class="lb-ai__mesa">
+                              <i><b>2x1</b></i><i><b>20%</b></i><i><b>3 c.</b></i><i class="lb-ai__sinfoto"><b>15%</b></i>
+                              <i><b>WApp</b></i><i><b>10%</b></i><i><b>2x1</b></i><i><b>25%</b></i>
+                            </div>
+                          </div>
+                          <div class="lb-ai__estado"><span>Armando carteles…</span><span>8 carteles listos ✓</span></div>
+                          <div class="lb-ai__progreso"><span></span></div>
+                        </div>
+                        <p class="lb-resumen">Foto pendiente · link de la imagen enviado</p>
+                      </div>
+                    </div>
+
+                    <div class="cz__slide lb-paso">
+                      <p class="cz__num">05 · Paso 4</p>
+                      <div class="lb-txt"><h4>Chequeo contra el PDF</h4><p>Antes de imprimir, cada cartel se compara con la campaña: precio, descuento y vigencia.</p></div>
+                      <div class="lb-escena">
+                        <div class="lb-comp">
+                          <div class="lb-comp__cab"><span>En el PDF</span><span></span><span>En el cartel</span></div>
+                          <div class="lb-comp__fila"><span>2x1</span><i>→</i><span>2x1</span></div>
+                          <div class="lb-comp__fila"><span>20%</span><i>→</i><span>20%</span></div>
+                          <div class="lb-comp__fila"><span>3 cuotas</span><i>→</i><span>3 cuotas</span></div>
+                          <div class="lb-comp__fila"><span>15%</span><i>→</i><span>15%</span></div>
+                        </div>
+                        <p class="lb-resumen">Todo coincide · 0 diferencias</p>
+                      </div>
+                    </div>
+
+                    <div class="cz__slide lb-paso">
+                      <p class="cz__num">06 · Resultado</p>
+                      <div class="lb-txt"><h4>De 2 días a 2 minutos</h4><p>La cartelería del mes queda lista para revisar e imprimir, y el tiempo queda para lo creativo.</p></div>
+                      <div class="lb-escena">
+                        <div class="lb-tiempo">
+                          <div class="lb-tiempo__fila lb-tiempo__fila--antes"><span>Antes</span><div><i></i></div><b>2 días</b></div>
+                          <div class="lb-tiempo__fila lb-tiempo__fila--ahora"><span>Ahora</span><div><i></i></div><b>2 min</b></div>
+                        </div>
+                        <p class="cz__big lb-ahora">2 min</p>
+                      </div>
+                    </div>
+
+                    <button class="cz__tap cz__tap--izq" aria-label="anterior"></button>
+                    <button class="cz__tap cz__tap--der" aria-label="siguiente"></button>
+                  </div>
+                  <!-- videos de Lab (Arbolito, Botiquín, Sérums) sacados de la página; los archivos siguen en assets/video/puerto -->
+                </div>
+              </section>
+
+            </div>
+          </div>
+
+          <!-- FICHA DE PRODUCTO (tienda Mini Ánima) — se completa desde script.js -->
+          <div class="tn-ficha" id="tn-ficha">
+            <div class="tn-ficha__header">
+              <button class="tn-ficha__back" onclick="cerrarFichaTienda()">← volver a la tienda</button>
+            </div>
+            <div class="tn-ficha__scroll">
+              <div class="carrusel tn-ficha__carrusel">
+                <div class="carrusel__track" id="tn-ficha-track"></div>
+                <div class="carrusel__dots" id="tn-ficha-dots"></div>
+              </div>
+              <p class="tn-ficha__nombre" id="tn-ficha-nombre"></p>
+              <p class="tn-ficha__credito">Foto de producto, edición y placas: Jaz</p>
+            </div>
+          </div>
+
+          <!-- VISOR DE STORY (modal multi-slide, compartido por todas las apps) -->
+          <div class="story-viewer" id="story-viewer">
+            <div class="story-viewer__progress-wrap" id="story-progress-wrap"></div>
+            <button class="story-viewer__sound" id="story-sound-btn" onclick="toggleSonidoStory(event)">🔇</button>
+            <button class="story-viewer__close" onclick="cerrarStory()">✕</button>
+            <div id="story-slides"></div>
+            <div class="story-viewer__tap-zone story-viewer__tap-zone--izq" id="story-tap-izq"></div>
+            <div class="story-viewer__tap-zone story-viewer__tap-zone--der" id="story-tap-der"></div>
+          </div>
+
+          <!-- VISOR DE VIDEO COMPLETO (reels, videos de carrusel — con sonido) -->
+          <div class="video-viewer" id="video-viewer">
+            <button class="video-viewer__close" onclick="cerrarVideoCompleto()">✕</button>
+            <video class="video-viewer__el" id="video-viewer-el" playsinline></video>
+          </div>
+
+        </div>
+      </div>
+    </div>
+
+    <button class="m04__parada-btn" onclick="irAConTransicion(5, 'baja')">
+      <img src="assets/img/web/boton_3.webp" alt="solicitar parada" class="btn__img"
+        onerror="this.style.display='none'; this.nextElementSibling.style.display='inline';">
+      <span style="display:none;">📍 SOLICITAR PARADA</span>
+    </button>
+  </section>
+
+  <!-- ══ TRANSICIÓN 04→05 — BAJANDO LA ESCALERA ══ -->
+  <section id="transicion-baja" class="transicion transicion--baja">
+    <video class="transicion__video" muted loop playsinline preload="none">
+      <source src="assets/video/BAJADA.mp4" type="video/mp4">
+    </video>
+  </section>
+  <section id="momento-05" class="momento m05" data-momento="5">
+    <button class="nav-volver" onclick="irA(4)">← volver</button>
+    <img
+      src="assets/img/web/PARTE_DE_ATRAS.webp"
+      alt="Colectivo Línea 005 alejándose, info de contacto en la luneta trasera"
+      class="m05__cole-img"
+      id="cole-espalda"
+    >
+    <div class="m05__boleto" id="m05-boleto">
+      <p class="boleto__linea">LÍNEA 005 · FIN DEL RECORRIDO</p>
+      <p class="m05__pregunta">¿Próxima parada?</p>
+      <p class="boleto__nombre">Jazmín González Veiga</p>
+      <div class="boleto__links boleto__links--fila">
+        <a class="boleto__link" href="mailto:gonzalezveigajazmin@gmail.com"><b>Escribime</b><span>gonzalezveigajazmin@gmail.com</span></a>
+        <a class="boleto__link" href="https://www.linkedin.com/in/jazmingonvei" target="_blank" rel="noopener"><b>LinkedIn</b><span>/in/jazmingonvei</span></a>
+      </div>
+      <button type="button" class="m05__ver-trabajos" onclick="irA(4)">← volver a ver los trabajos</button>
+    </div>
+    <div class="zocalo">
+      <button class="m05__inicio-btn" onclick="irA(1)">
+        <img src="assets/img/web/boton_4.webp" alt="volver al inicio" class="btn__img"
+          onerror="this.style.display='none'; this.nextElementSibling.style.display='inline';">
+        <span style="display:none;">↻ volver al inicio</span>
+      </button>
+    </div>
+  </section>
+
+  <!-- ══ VISOR GRANDE: las piezas de las apps se abren a pantalla completa ══ -->
+  <div class="visor" id="visor" role="dialog" aria-label="Pieza en grande" hidden>
+    <button type="button" class="visor__cerrar" id="visor-cerrar">✕ Cerrar</button>
+    <button type="button" class="visor__flecha visor__flecha--ant" id="visor-ant" aria-label="Anterior">‹</button>
+    <div class="visor__media" id="visor-media"></div>
+    <button type="button" class="visor__flecha visor__flecha--sig" id="visor-sig" aria-label="Siguiente">›</button>
+    <p class="visor__cuenta" id="visor-cuenta"></p>
+  </div>
+
+  <script src="script.js?v=20261216b"></script>
+</body>
+</html>
