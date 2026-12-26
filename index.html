@@ -17,12 +17,14 @@
   <meta name="twitter:image" content="https://jazgonvei.com.ar/assets/img/web/og-linea005.jpg">
   <link rel="icon" href="assets/img/web/favicon-005.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="assets/img/web/icono-005-180.png">
-  <link rel="preload" as="image" href="assets/img/web/COLECTIVO_FRENTE.webp">
+  <link rel="preload" as="image" href="assets/img/web/COLECTIVO_FRENTE_1600.webp" imagesrcset="assets/img/web/COLECTIVO_FRENTE_1100.webp 1100w, assets/img/web/COLECTIVO_FRENTE_1600.webp 1600w, assets/img/web/COLECTIVO_FRENTE.webp 2600w" imagesizes="(max-width: 600px) 143vw, 110vw" fetchpriority="high">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <!-- una sola familia: Montserrat (pesos 300–900 + itálicas) -->
-  <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,300;1,400;1,700;1,800;1,900&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css?v=20261217a">
+  <!-- la tipografía no frena la entrada: se aplica apenas llega -->
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,300;1,400;1,700;1,800;1,900&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
+  <noscript><link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,300;1,400;1,700;1,800;1,900&display=swap" rel="stylesheet"></noscript>
+  <link rel="stylesheet" href="style.css?v=20261226a">
 </head>
 <body>
 
@@ -61,13 +63,19 @@
       <a class="boleto__link" href="mailto:gonzalezveigajazmin@gmail.com"><b>Escribime</b><span>gonzalezveigajazmin@gmail.com</span></a>
       <a class="boleto__link" href="https://www.linkedin.com/in/jazmingonvei" target="_blank" rel="noopener"><b>LinkedIn</b><span>/in/jazmingonvei</span></a>
     </div>
+    <a class="legal-link" href="privacidad.html">Privacidad y uso del contenido</a>
   </div>
 
   <!-- ══ 01 — SUBIR AL COLECTIVO ══ -->
   <section id="momento-01" class="momento m01 activo" data-momento="1">
     <div class="m01__escena">
       <img
-        src="assets/img/web/COLECTIVO_FRENTE.webp"
+        src="assets/img/web/COLECTIVO_FRENTE_1600.webp"
+        srcset="assets/img/web/COLECTIVO_FRENTE_1100.webp 1100w, assets/img/web/COLECTIVO_FRENTE_1600.webp 1600w, assets/img/web/COLECTIVO_FRENTE.webp 2600w"
+        sizes="(max-width: 600px) 143vw, 110vw"
+        width="2600" height="1733" fetchpriority="high"
+        style="background-image:url(data:image/webp;base64,UklGRhYFAABXRUJQVlA4WAoAAAAwAAAALwAAHwAASUNDUMgBAAAAAAHIAAAAAAQwAABtbnRyUkdCIFhZWiAH4AABAAEAAAAAAABhY3NwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAQAA9tYAAQAAAADTLQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAlkZXNjAAAA8AAAACRyWFlaAAABFAAAABRnWFlaAAABKAAAABRiWFlaAAABPAAAABR3dHB0AAABUAAAABRyVFJDAAABZAAAAChnVFJDAAABZAAAAChiVFJDAAABZAAAAChjcHJ0AAABjAAAADxtbHVjAAAAAAAAAAEAAAAMZW5VUwAAAAgAAAAcAHMAUgBHAEJYWVogAAAAAAAAb6IAADj1AAADkFhZWiAAAAAAAABimQAAt4UAABjaWFlaIAAAAAAAACSgAAAPhAAAts9YWVogAAAAAAAA9tYAAQAAAADTLXBhcmEAAAAAAAQAAAACZmYAAPKnAAANWQAAE9AAAApbAAAAAAAAAABtbHVjAAAAAAAAAAEAAAAMZW5VUwAAACAAAAAcAEcAbwBvAGcAbABlACAASQBuAGMALgAgADIAMAAxADZBTFBIowEAAA2Qa9vWsT37PC8/xbZZmZV5Ae6dlGnd2rbd2bZt2873fs9z4uw/uYGImAD832E627Bbu83jP/wDEsWlm7WsUzzzMW/bXd5nLTyoOqVJhQGtS3wqKH5O962VP5WtVvzzx0/v9MbNt18pPWvhD/0ODaImidNMNpPTqiVGHCgwvgTOKQLzEwDj42cxJio5fORn/Tu75VL5Wxcfbyotv/pjU/XzcwJezXoQBPXKgeqVeg6is5rtWuULqe/DfYW/A0y5/sNrc+TquB1PLSNT7vkXUs2Gx146AvzEdxyEeeNAdK92dc+RXt+o7zPsw9VLE47U7OeDap+9bCwUPe0JB5rKgxt+BTsmee1qvHpx/Y1lGEdq36t07umg9wxRDhz8uNqrZwy2PXWtQvHrWRClVMLRG5MfvokMA9YjJc6BzELBB1fwMU16E0I5XhPLkaZnLKgq77NCwbsUSPmpXesH+dfqRQKBuo8OfukgubzbI8EeXjApfXqYcwUVhUhoIHMbvB8WgJ7cXlEiMVALxa/d+vBpjCL8vPiewZ/bVad9KQp1ir+1Dv87AFZQOCB8AQAA0AgAnQEqMAAgAD7RVqJLqCSjIaqt+QAaCWIAxPlmexrtg3jp9KVtgYJnneAHOBTwky3imPYXTgEqCnB/Vu2U2OQtXoKG7tZp/wam2s5HgAD5471ZGs+xH+n5EW7pxjxAdTyj+Leu0v4u9/3iLOUSKCrj70WJIFfF3K2Lm+UhEkUueJQTZI2CpJMiUNhaBe5p48gZthSn5YSsdv+zceSQAkIbPHLclSdKdaOMtybihG4SWBkLkPrsMJd/yT1DMheG9+muJdj+VFVxUyrLB7cA1J1b8IdVqF5QhaSq7/UoR9/Fauo/ueEQzn6ETPb7c3ycSNYPoxEldB4HOn7MZ1Uit/Q34J0Q7bf3ov042co1EcneLr3HhpJppUuN0LGWFkz3hzeJam9BBZj9V8K7gmIw94yKwhXyRLCNiHoTH9uAALGaJVWA7Ps5J9Sgyr5V4BKFMKWqxFzqRAkrkDMLGX+ULuYFMkfm0uP0U7L8LgkL0aAlTao7iIGEwwfgAAA=)"
+        onload="this.style.backgroundImage='none'"
         alt="Colectivo Línea 005 llegando a la parada"
         class="m01__cole-img"
         id="cole-frente"
@@ -89,8 +97,8 @@
 
   <!-- ══ TRANSICIÓN 01→02 — SUBIENDO LA ESCALERA ══ -->
   <section id="transicion-sube" class="transicion transicion--sube">
-    <video class="transicion__video" muted loop playsinline preload="auto">
-      <source src="assets/video/SUBIDA.mp4" type="video/mp4">
+    <video class="transicion__video" muted loop playsinline preload="none">
+      <source src="assets/video/SUBIDA_480.mp4" type="video/mp4">
     </video>
   </section>
 
@@ -101,14 +109,14 @@
     <div class="pano" id="pano">
       <div class="pano__track" id="pano-track">
         <!-- panorámica de Jaz: lector de SUBE a la izquierda, interior a la derecha -->
-        <img src="assets/img/web/PANORAMICA_INTERIOR_v3.jpg" alt="Interior del colectivo La Feliz con el lector de SUBE" class="pano__img" id="pano-img" draggable="false">
+        <img loading="lazy" data-pronto src="assets/img/web/PANORAMICA_INTERIOR_v3.webp" alt="Interior del colectivo La Feliz con el lector de SUBE" class="pano__img" id="pano-img" draggable="false">
         <!-- hoja con CV resumido: viaja con la imagen, sobre el interior -->
         <div class="pano__papel" id="pano-papel">
           <div class="m02__papel-wrap" id="papel-cv">
             <div class="tablilla-caja">
               <div class="tablilla" role="img" aria-label="CV de Jazmín González Veiga">
                 <span class="tablilla__clip" aria-hidden="true"></span>
-                <img src="assets/img/web/CV_VISUAL.jpg" alt="" class="tablilla__cv" draggable="false">
+                <img loading="lazy" data-pronto src="assets/img/web/CV_VISUAL.jpg" alt="" class="tablilla__cv" draggable="false">
               </div>
             </div>
           </div>
@@ -120,7 +128,7 @@
       <button type="button" class="pano__pista" id="pano-pista" onclick="panoIr(1)"><span aria-hidden="true">←</span> Arrastrá para pagar la SUBE</button>
       <div class="pano__pago" id="pano-pago">
         <button class="m02__sube" id="m02-sube" onclick="pagarDesdeInterior()" aria-label="Pagar con la SUBE y empezar el viaje">
-          <img src="assets/img/web/TARJETA_SUBE.webp" alt="Tarjeta SUBE" class="m02__sube-img" draggable="false">
+          <img loading="lazy" data-pronto src="assets/img/web/TARJETA_SUBE.webp" alt="Tarjeta SUBE" class="m02__sube-img" draggable="false">
         </button>
         <p class="m03__tip m02__tip">Tocá la SUBE para pagar el boleto</p>
       </div>
@@ -132,7 +140,7 @@
     <button class="nav-volver" onclick="irA(2)">← volver</button>
 
     <div class="m03__lector-wrap">
-      <img
+      <img loading="lazy" data-pronto
         src="assets/img/web/LECTOR_SUBE.jpg"
         alt="Lector de SUBE en el colectivo"
         class="m03__lector-img"
@@ -144,7 +152,7 @@
 
       <div class="zocalo zocalo--m03">
         <button class="m03__card" id="sube-card" onclick="pagarSube()" aria-label="Pagar con la SUBE">
-          <img
+          <img loading="lazy" data-pronto
             src="assets/img/web/TARJETA_SUBE.webp"
             alt="Tarjeta SUBE"
             class="m03__card-img"
@@ -161,7 +169,7 @@
   <section id="momento-04" class="momento m04" data-momento="4">
     <button class="nav-volver nav-volver--claro" onclick="irA(2)">← volver</button>
 
-    <img
+    <img loading="lazy" data-pronto
       src="assets/img/web/COLECTIVO_POV.jpg"
       alt="Interior del colectivo en movimiento"
       class="m04__fondo-img"
@@ -178,24 +186,24 @@
             </div>
             <div class="hm-body">
               <button class="hm-avatar" onclick="abrirCV()" aria-label="Ver CV de Jaz">
-                <img src="assets/img/web/AVATAR_JAZ.webp" alt="Jaz Gonvei" class="hm-avatar__img">
+                <img loading="lazy" data-pronto src="assets/img/web/AVATAR_JAZ.webp" alt="Jaz Gonvei" class="hm-avatar__img">
                 <span class="hm-label">Jaz Gonvei · ver CV</span>
               </button>
               <div class="hm-grid">
                 <button class="hm-app" onclick="abrirApp('mini')">
-                  <img src="assets/img/web/ICONO_MINI_V2.svg" alt="" class="hm-app__icon">
+                  <img loading="lazy" data-pronto src="assets/img/web/ICONO_MINI_V2.svg" alt="" class="hm-app__icon">
                   <span class="hm-label">Mini Ánima</span>
                 </button>
                 <button class="hm-app" onclick="abrirApp('chez')">
-                  <img src="assets/img/web/ICONO_CHEZ_V2.svg" alt="" class="hm-app__icon">
+                  <img loading="lazy" data-pronto src="assets/img/web/ICONO_CHEZ_V2.svg" alt="" class="hm-app__icon">
                   <span class="hm-label">CHEZ Coffee</span>
                 </button>
                 <button class="hm-app" onclick="abrirApp('lolet')">
-                  <img src="assets/img/web/ICONO_LOLET_V2.svg" alt="" class="hm-app__icon">
+                  <img loading="lazy" data-pronto src="assets/img/web/ICONO_LOLET_V2.svg" alt="" class="hm-app__icon">
                   <span class="hm-label">Lolet Bikinis</span>
                 </button>
                 <button class="hm-app" onclick="abrirApp('farmacias')">
-                  <img src="assets/img/web/ICONO_FARMACIAS_V2.svg" alt="" class="hm-app__icon">
+                  <img loading="lazy" data-pronto src="assets/img/web/ICONO_FARMACIAS_V2.svg" alt="" class="hm-app__icon">
                   <span class="hm-label">Farmacias del Puerto</span>
                 </button>
               </div>
@@ -210,7 +218,7 @@
             <div class="cv-viewer__scroll" id="cv-viewer-scroll">
               <div class="cvh cva">
                 <div class="cva__top">
-                  <img class="cva__foto" src="assets/img/web/FOTO_JAZ.jpg" alt="Foto de Jazmín González Veiga">
+                  <img loading="lazy" data-pronto class="cva__foto" src="assets/img/web/FOTO_JAZ.jpg" alt="Foto de Jazmín González Veiga">
                   <h2 class="cva__nombre">Jazmín González Veiga</h2>
                   <p class="cva__rol">Publicista · Social Media y Contenido Digital</p>
                   <p class="cva__lugar">📍 Mar del Plata, Argentina</p>
@@ -335,23 +343,23 @@
                   <div class="carrusel" data-carrusel="chez-combo">
                   <div class="carrusel__track">
                     <img class="carrusel__img" src="assets/img/chez/CARRU COMBO 1.jpg" alt="Decime si esto no es un buen plan · 1" loading="lazy">
-                    <video poster="assets/img/posters/SANGUCHE 55.jpg" class="carrusel__img" src="assets/video/chez/SANGUCHE 55.mp4" loop muted playsinline preload="none"></video>
+                    <video data-poster="assets/img/posters/SANGUCHE 55.jpg" class="carrusel__img" src="assets/video/chez/SANGUCHE 55.mp4" loop muted playsinline preload="none"></video>
                     <img class="carrusel__img" src="assets/img/chez/CARRU COMBO 2.jpg" alt="Decime si esto no es un buen plan · 3" loading="lazy">
                   </div>
                   <div class="carrusel__dots"></div>
                   </div>
                   <div class="app-view__masonry"><div class="media-item media-item--tall" data-caption="A qué huele CHEZ a las 8am">
-                    <video class="media-video" loop muted playsinline preload="none" poster="assets/img/chez/PORTADA 8AM.jpg">
+                    <video class="media-video" loop muted playsinline preload="none" data-poster="assets/img/chez/PORTADA 8AM.jpg">
                       <source src="assets/video/chez/MEDIALUNAS.mp4" type="video/mp4">
                     </video>
                     <span class="media-badge">▶ video</span>
                   </div><div class="media-item media-item--tall" data-caption="Vamos por un café">
-                    <video poster="assets/img/posters/REEL GENERICO.jpg" class="media-video" loop muted playsinline preload="none">
+                    <video data-poster="assets/img/posters/REEL GENERICO.jpg" class="media-video" loop muted playsinline preload="none">
                       <source src="assets/video/chez/REEL GENERICO.mp4" type="video/mp4">
                     </video>
                     <span class="media-badge">▶ video</span>
                   </div><div class="media-item media-item--tall" data-caption="Horno abierto">
-                    <video poster="assets/img/posters/HORNO ABIERTO.jpg" class="media-video" loop muted playsinline preload="none">
+                    <video data-poster="assets/img/posters/HORNO ABIERTO.jpg" class="media-video" loop muted playsinline preload="none">
                       <source src="assets/video/chez/HORNO ABIERTO.mp4" type="video/mp4">
                     </video>
                     <span class="media-badge">▶ video</span>
@@ -457,48 +465,48 @@
                   <div class="carrusel__dots"></div>
                   </div>
                   <div class="app-view__masonry"><div class="media-item media-item--tall" data-caption="Body Surf UV">
-                    <video poster="assets/img/posters/REEL BODY SURF HQ.jpg" class="media-video" loop muted playsinline preload="none">
+                    <video data-poster="assets/img/posters/REEL BODY SURF HQ.jpg" class="media-video" loop muted playsinline preload="none">
                       <source src="assets/video/mini/REEL BODY SURF HQ.mp4" type="video/mp4">
                     </video>
                     <span class="media-badge">▶ video</span>
                   </div><div class="media-item media-item--tall" data-caption="El diseño de la colección Mini Girl">
-                    <video poster="assets/img/posters/REEL COLECCION MINI GIRL HQ.jpg" class="media-video" loop muted playsinline preload="none">
+                    <video data-poster="assets/img/posters/REEL COLECCION MINI GIRL HQ.jpg" class="media-video" loop muted playsinline preload="none">
                       <source src="assets/video/mini/REEL COLECCION MINI GIRL HQ.mp4" type="video/mp4">
                     </video>
                     <span class="media-badge">▶ video</span>
                   </div><div class="media-item media-item--tall" data-caption="Imposible elegir uno · 12 cuotas">
-                    <video poster="assets/img/posters/REEL 12 CUOTAS HQ.jpg" class="media-video" loop muted playsinline preload="none">
+                    <video data-poster="assets/img/posters/REEL 12 CUOTAS HQ.jpg" class="media-video" loop muted playsinline preload="none">
                       <source src="assets/video/mini/REEL 12 CUOTAS HQ.mp4" type="video/mp4">
                     </video>
                     <span class="media-badge">▶ video</span>
                   </div><div class="media-item media-item--tall" data-caption="Body Faldón">
-                    <video poster="assets/img/posters/REEL BODY FALDON HQ.jpg" class="media-video" loop muted playsinline preload="none">
+                    <video data-poster="assets/img/posters/REEL BODY FALDON HQ.jpg" class="media-video" loop muted playsinline preload="none">
                       <source src="assets/video/mini/REEL BODY FALDON HQ.mp4" type="video/mp4">
                     </video>
                     <span class="media-badge">▶ video</span>
                   </div><div class="media-item media-item--tall" data-caption="Volvieron los zuecos">
-                    <video poster="assets/img/posters/REEL ZUECOS.jpg" class="media-video" loop muted playsinline preload="none">
+                    <video data-poster="assets/img/posters/REEL ZUECOS.jpg" class="media-video" loop muted playsinline preload="none">
                       <source src="assets/video/mini/REEL ZUECOS.mp4" type="video/mp4">
                     </video>
                     <span class="media-badge">▶ video</span>
                   </div><div class="media-item media-item--tall" data-caption="Regalos de Navidad">
-                    <video poster="assets/img/posters/REEL REGALOS NAVIDAD.jpg" class="media-video" loop muted playsinline preload="none">
+                    <video data-poster="assets/img/posters/REEL REGALOS NAVIDAD.jpg" class="media-video" loop muted playsinline preload="none">
                       <source src="assets/video/mini/REEL REGALOS NAVIDAD.mp4" type="video/mp4">
                     </video>
                     <span class="media-badge">▶ video</span>
                   </div><div class="media-item media-item--tall" data-caption="Unboxing">
-                    <video poster="assets/img/posters/REEL UNBOXING.jpg" class="media-video" loop muted playsinline preload="none">
+                    <video data-poster="assets/img/posters/REEL UNBOXING.jpg" class="media-video" loop muted playsinline preload="none">
                       <source src="assets/video/mini/REEL UNBOXING.mp4" type="video/mp4">
                     </video>
                     <span class="media-badge">▶ video</span>
                   </div><div class="media-item media-item--tall" data-caption="Mensajes del grupo en diciembre">
-                    <video poster="assets/img/posters/REEL HUMOR DICIEMBRE.jpg" class="media-video" loop muted playsinline preload="none">
+                    <video data-poster="assets/img/posters/REEL HUMOR DICIEMBRE.jpg" class="media-video" loop muted playsinline preload="none">
                       <source src="assets/video/mini/REEL HUMOR DICIEMBRE.mp4" type="video/mp4">
                     </video>
                     <span class="media-etiqueta">Always On</span>
                     <span class="media-badge">▶ video</span>
                   </div><div class="media-item media-item--tall" data-caption="Figuritas del Mundial">
-                    <video poster="assets/img/posters/REEL MUNDIAL.jpg" class="media-video" loop muted playsinline preload="none">
+                    <video data-poster="assets/img/posters/REEL MUNDIAL.jpg" class="media-video" loop muted playsinline preload="none">
                       <source src="assets/video/mini/REEL MUNDIAL.mp4" type="video/mp4">
                     </video>
                     <span class="media-etiqueta">Always On</span>
@@ -838,22 +846,22 @@
                   <div class="carrusel__dots"></div>
                   </div>
                   <div class="app-view__masonry"><div class="media-item media-item--tall" data-caption="No necesitás 20 productos">
-                    <video poster="assets/img/posters/REEL 20 PRODUCTOS HQ.jpg" class="media-video" loop muted playsinline preload="none">
+                    <video data-poster="assets/img/posters/REEL 20 PRODUCTOS HQ.jpg" class="media-video" loop muted playsinline preload="none">
                       <source src="assets/video/puerto/REEL 20 PRODUCTOS HQ.mp4" type="video/mp4">
                     </video>
                     <span class="media-badge">▶ video</span>
                   </div><div class="media-item media-item--tall" data-caption="Hay algo que no te puede faltar en el bolso">
-                    <video poster="assets/img/posters/REEL BOLSO HQ.jpg" class="media-video" loop muted playsinline preload="none">
+                    <video data-poster="assets/img/posters/REEL BOLSO HQ.jpg" class="media-video" loop muted playsinline preload="none">
                       <source src="assets/video/puerto/REEL BOLSO HQ.mp4" type="video/mp4">
                     </video>
                     <span class="media-badge">▶ video</span>
                   </div><div class="media-item media-item--tall" data-caption="Pedido por WhatsApp">
-                    <video poster="assets/img/posters/PEDIDO POR WHATSAPP.jpg" class="media-video" loop muted playsinline preload="none">
+                    <video data-poster="assets/img/posters/PEDIDO POR WHATSAPP.jpg" class="media-video" loop muted playsinline preload="none">
                       <source src="assets/video/puerto/PEDIDO POR WHATSAPP.mp4" type="video/mp4">
                     </video>
                     <span class="media-badge">▶ video</span>
                   </div><div class="media-item media-item--tall" data-caption="Tu perfume favorito con 20% off">
-                    <video poster="assets/img/posters/PERFUME 20OFF.jpg" class="media-video" loop muted playsinline preload="none">
+                    <video data-poster="assets/img/posters/PERFUME 20OFF.jpg" class="media-video" loop muted playsinline preload="none">
                       <source src="assets/video/puerto/PERFUME 20OFF.mp4" type="video/mp4">
                     </video>
                     <span class="media-badge">▶ video</span>
@@ -1002,7 +1010,7 @@
     </div>
 
     <button class="m04__parada-btn" onclick="irAConTransicion(5, 'baja')">
-      <img src="assets/img/web/boton_3.webp" alt="solicitar parada" class="btn__img"
+      <img loading="lazy" data-pronto src="assets/img/web/boton_3.webp" alt="solicitar parada" class="btn__img"
         onerror="this.style.display='none'; this.nextElementSibling.style.display='inline';">
       <span style="display:none;">📍 SOLICITAR PARADA</span>
     </button>
@@ -1011,12 +1019,12 @@
   <!-- ══ TRANSICIÓN 04→05 — BAJANDO LA ESCALERA ══ -->
   <section id="transicion-baja" class="transicion transicion--baja">
     <video class="transicion__video" muted loop playsinline preload="none">
-      <source src="assets/video/BAJADA.mp4" type="video/mp4">
+      <source src="assets/video/BAJADA_480.mp4" type="video/mp4">
     </video>
   </section>
   <section id="momento-05" class="momento m05" data-momento="5">
     <button class="nav-volver" onclick="irA(4)">← volver</button>
-    <img
+    <img loading="lazy" data-pronto
       src="assets/img/web/PARTE_DE_ATRAS.webp"
       alt="Colectivo Línea 005 alejándose, info de contacto en la luneta trasera"
       class="m05__cole-img"
@@ -1034,7 +1042,7 @@
     </div>
     <div class="zocalo">
       <button class="m05__inicio-btn" onclick="irA(1)">
-        <img src="assets/img/web/boton_4.webp" alt="volver al inicio" class="btn__img"
+        <img loading="lazy" data-pronto src="assets/img/web/boton_4.webp" alt="volver al inicio" class="btn__img"
           onerror="this.style.display='none'; this.nextElementSibling.style.display='inline';">
         <span style="display:none;">↻ volver al inicio</span>
       </button>
@@ -1050,6 +1058,6 @@
     <p class="visor__cuenta" id="visor-cuenta"></p>
   </div>
 
-  <script src="script.js?v=20261217a"></script>
+  <script src="script.js?v=20261226a"></script>
 </body>
 </html>

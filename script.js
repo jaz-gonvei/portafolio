@@ -42,7 +42,16 @@ function irAConTransicion(numeroDestino, tipo) {
     if (videoTransicion) videoTransicion.pause();
     irA(numeroDestino);
   };
-  const timer = setTimeout(terminar, duracion);
+  // si la imagen de la pantalla que sigue todavía no llegó, el muñeco sigue subiendo
+  // hasta que esté (como mucho 6 s) en vez de mostrar una pantalla oscura vacía
+  const imagen = document.getElementById(tipo === 'sube' ? 'pano-img' : 'cole-espalda');
+  if (imagen) imagen.loading = 'eager';
+  const inicio = Date.now();
+  let timer = setTimeout(function revisar() {
+    const lista = !imagen || (imagen.complete && imagen.naturalWidth);
+    if (lista || Date.now() - inicio > 6000) terminar();
+    else timer = setTimeout(revisar, 150);
+  }, duracion);
   // tocar durante la escalera la saltea
   transicion.addEventListener('click', terminar);
   transicionEnCurso = terminar;
@@ -55,7 +64,47 @@ function precargarBajada() {
   const v = document.querySelector('#transicion-baja video');
   if (v && v.preload !== 'auto') { v.preload = 'auto'; v.load(); }
 }
-window.addEventListener('load', () => setTimeout(precargarBajada, 4000));
+
+/* ── CARGA POR TURNOS ──
+   Primero se ve el colectivo; recién después bajan, de fondo, las pantallas que siguen.
+   Lo que todavía no llegó igual se carga solo cuando la pantalla se abre (loading="lazy"). */
+function traerImagenes(contenedor) {
+  if (!contenedor) return Promise.resolve();
+  const imgs = [...contenedor.querySelectorAll('img[data-pronto]')];
+  return Promise.all(imgs.map(img => new Promise(listo => {
+    img.removeAttribute('data-pronto');
+    if (img.complete && img.naturalWidth) return listo();
+    img.addEventListener('load', listo, { once: true });
+    img.addEventListener('error', listo, { once: true });
+    img.loading = 'eager';
+  })));
+}
+
+function ponerPosters(contenedor) {
+  if (!contenedor) return;
+  contenedor.querySelectorAll('video[data-poster]').forEach(v => {
+    v.poster = v.dataset.poster;
+    v.removeAttribute('data-poster');
+  });
+}
+
+async function cargarPorTurnos() {
+  const cole = document.getElementById('cole-frente');
+  if (momentoActual === 1 && cole && !(cole.complete && cole.naturalWidth)) {
+    await new Promise(listo => {
+      cole.addEventListener('load', listo, { once: true });
+      cole.addEventListener('error', listo, { once: true });
+      setTimeout(listo, 8000);
+    });
+  }
+  const pano = document.getElementById('pano-img');
+  if (pano) pano.loading = 'eager';
+  const subida = document.querySelector('#transicion-sube video');
+  if (subida && subida.paused) { subida.preload = 'auto'; subida.load(); }
+  for (const n of [2, 3, 4, 5]) await traerImagenes(document.getElementById('momento-0' + n));
+  precargarBajada();
+  ponerPosters(document);
+}
 
 
 /* ── DESPLAZAMIENTO SUAVE entre 02 y 03 ──
@@ -198,7 +247,7 @@ function resetSube() {
 }
 
 /* ── INICIALIZACIÓN ── */
-window.addEventListener('load', () => {
+document.addEventListener('DOMContentLoaded', () => {
   restaurarMomento();
   initSube();
   initFiltros();
@@ -217,6 +266,7 @@ window.addEventListener('load', () => {
   initGestos();
   initPano();
   initEscalaCelu();
+  cargarPorTurnos();
 });
 
 /* ── PAPEL CV — swipe horizontal (derecha = fuera, izquierda = vuelve) ── */
@@ -397,6 +447,7 @@ function abrirApp(nombre) {
   const appTarget = document.getElementById('app-' + nombre);
   if (appTarget) {
     appTarget.style.display = 'flex';
+    ponerPosters(appTarget);
     appTarget.querySelector('.app-view__scroll').scrollTop = 0;
     appTarget.querySelectorAll('video').forEach(v => v.play().catch(() => {}));
     requestAnimationFrame(() => appTarget.querySelectorAll('.cz__slide.activo').forEach(ajustarPlaca));
